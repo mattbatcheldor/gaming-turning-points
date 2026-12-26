@@ -897,5 +897,430 @@
     ],
     "fact": "Atari development and prior home game confirmed; first vector game and zoom details require closer verification.",
     "doubt": true
+  },
+  "0|Nimrod": {
+    "doc": [
+      "xGNkb66Fuw8",
+      "Video Game History Project: Nimrod"
+    ],
+    "mediaNote": "Original gameplay not located; recreation excluded."
+  },
+  "0|Tennis for Two": {
+    "doc": [
+      "6QSHZ20MQfE",
+      "Stony Brook University: When Games Went Click"
+    ]
+  },
+  "0|Spacewar!": {
+    "game": [
+      "Rmvb4Hktv7U",
+      "PDP-1 Spacewar! demonstration"
+    ],
+    "doc": [
+      "_L1HeZ2kPck",
+      "Computer History Museum: Spacewar!"
+    ]
+  },
+  "0|Magnavox Odyssey": {
+    "game": [
+      "Dn5e8Fsabpc",
+      "The Strong Museum: original 1972 promotional demonstration"
+    ],
+    "doc": [
+      "sEZtLtBouns",
+      "Computer Museum Spain: Magnavox Odyssey"
+    ]
+  },
+  "0|Pong": {
+    "game": [
+      "fiShX2pTz9A",
+      "Original 1972 Atari arcade machine"
+    ],
+    "doc": [
+      "mF8O56fNc4A",
+      "Mouser Electronics: Pong, 50 years later"
+    ]
+  },
+  "0|The Oregon Trail": {
+    "doc": [
+      "QpV7dCBB3o8",
+      "Trailheads: Oregon Trail origins documentary"
+    ]
+  },
+  "0|Zork": {
+    "doc": [
+      "ikYv6OsgGSk",
+      "MIT: Zork and early text adventures"
+    ]
+  },
+  "0|Rogue": {
+    "game": [
+      "vxF1osPkplA",
+      "Scott Manley: original text-terminal Rogue"
+    ],
+    "doc": [
+      "jBSwCookaSA",
+      "Video Game Years: Rogue and roguelikes"
+    ]
+  },
+  "0|Maze War": {
+    "doc": [
+      "NgpdX7BNI-k",
+      "Maze War: historical overview"
+    ]
+  },
+  "0|Fairchild Channel F": {
+    "game": [
+      "a45lmvaA3KI",
+      "Platform example: 1976 Channel F Hockey"
+    ],
+    "doc": [
+      "Nnx-oNHtz6I",
+      "Archive Annex: Channel F story"
+    ]
+  },
+  "0|Bertie the Brain": {
+    "doc": [
+      "qIOXPabKdNc",
+      "Video Game History Project: Bertie the Brain"
+    ]
+  },
+  "0|OXO": {
+    "game": [
+      "vCTRWD3DFsA",
+      "Original 1952 code in EDSAC emulator"
+    ]
+  },
+  "0|Hamurabi": {
+    "game": [
+      "CiI9goXKhdo",
+      "PDP-8 Hamurabi demonstration"
+    ]
+  },
+  "0|Colossal Cave Adventure": {
+    "doc": [
+      "qyA9S_bOKzI",
+      "PC Gaming Chronicles: origins of PC gaming"
+    ]
+  },
+  "0|PLATO games": {
+    "game": [
+      "etqNqYfI_TM",
+      "PLATO original games demonstration"
+    ],
+    "doc": [
+      "qmuN_RpXn6I",
+      "PLATO@50: An Early Online Community"
+    ]
+  },
+  "0|MUD1": {
+    "doc": [
+      "Zctp972y_Eg",
+      "GET LAMP: Richard Bartle interview"
+    ],
+    "fact": "Supplied year is 1977, but the British Legends historical account dates original development to around 1978 at Essex University. Check date before changing case.",
+    "extra": "https://airy.british-legends.com/CMS/about-mud1-bl/history",
+    "doubt": true
+  },
+  "0|The 1983 crash": {
+    "doc": [
+      "kv7DJrLAZus",
+      "Gaming Historian: video game crash"
+    ]
+  },
+  "0|Home Pong": {
+    "game": [
+      "ZYmE6DtHb-8",
+      "1975 Sears Tele Games Pong hardware demonstration"
+    ]
+  },
+  "0|Empire": {
+    "game": [
+      "Yo8mrNPr_3o",
+      "Original PLATO Empire game demonstration"
+    ]
+  },
+  "3|You typed the game yourself": {
+    "fact": "Museum collection confirms BBC Micro type-in listings in period magazines. BBC Computer Literacy archive confirms public programming education. Curator memory is personal testimony, not independently verifiable.",
+    "extra": "https://www.computinghistory.org.uk/cgi/archive.pl?platform=BBC+Micro&type=Listing",
+    "extra2": "https://clp.bbcrewind.co.uk/",
+    "doc": [
+      "qXAubRZ-qjw",
+      "1985: Making TEXT ADVENTURE Games | Micro Live | Retro Gaming | BBC Archive"
+    ]
+  },
+  "3|Manic Miner": {
+    "game": [
+      "5mLg13QrGI0",
+      "MANIC MINER (1983) Walkthrough, ZX Spectrum"
+    ],
+    "doc": [
+      "LymCezUg7HI",
+      "Interview with Matthew Smith | Maker of Manic Miner (ZX Spectrum Game) | From Bedrooms To Billions"
+    ]
+  },
+  "3|Amstrad CPC 464": {
+    "game": [
+      "2Y-7YWu09Zc",
+      "Amstrad CPC - Games from 1984"
+    ],
+    "doc": [
+      "fB9M6RMtMUE",
+      "History of the Amstrad CPC. Part 1: From Hi-Fi to Home Computer, Release of the CPC 464."
+    ]
+  },
+  "3|Stryker's Run": {
+    "game": [
+      "nq2n6Nk_Jmc",
+      "Stryker's Run - Top 85 Games for the BBC Micro (13)"
+    ]
+  },
+  "3|ZX Spectrum": {
+    "doc": [
+      "cJNfk1fX4Qs",
+      "The Rubber Keyed Wonder - 40 years of the ZX Spectrum - The Retro Hour EP301"
+    ]
+  },
+  "3|Elite": {
+    "game": [
+      "owz7XExO-Wk",
+      "Original Elite on the BBC B - Computerphile"
+    ],
+    "doc": [
+      "GpWoF5uVgbA",
+      "The Making of ELITE (Computer Videogame)"
+    ]
+  },
+  "3|Commodore 64 price war": {
+    "doc": [
+      "cRw62R1jOTA",
+      "Engineering the Commodore 64 - An Interview with Dave Ziembicki"
+    ]
+  },
+  "3|Jet Set Willy": {
+    "game": [
+      "lLWAYNZVV3c",
+      "Jet Set Willy [1984] ZX Spectrum Runplay"
+    ],
+    "doc": [
+      "0GjTJt40VRY",
+      "From Manic Miner to Jet Set Willy: The Story and Games of Matthew Smith | Kim Justice"
+    ]
+  },
+  "3|Knight Lore": {
+    "game": [
+      "yqIbvJWm944",
+      "KNIGHT LORE (1984) Walkthrough, ZX Spectrum"
+    ]
+  },
+  "3|Chuckie Egg": {
+    "game": [
+      "D1TwmOeCvTw",
+      "Chuckie Egg for the BBC Micro"
+    ],
+    "doc": [
+      "4erIANUlKb0",
+      "Creating Chuckie Egg for the ZX Spectrum | Nigel Alderton | The Rubber-Keyed Wonder Movie"
+    ]
+  },
+  "3|Mastertronic budget games": {
+    "doc": [
+      "G3efADeNmtM",
+      "The Story of Mastertronic and Arcadia: Masters of Budget Games | Kim Justice"
+    ]
+  },
+  "3|Dizzy": {
+    "game": [
+      "qVcQOuB0C90",
+      "Dizzy by Codemasters - 1987 - Sinclair ZX Spectrum - Complete Play Through - Retro Gaming"
+    ],
+    "doc": [
+      "GRViDW3pDjI",
+      "How We Created Dizzy: Behind the Scenes of a Classic Game. We interviewed the Oliver twins."
+    ]
+  },
+  "3|Jetpac": {
+    "game": [
+      "e5nirxDvw_4",
+      "Jet Pac [1983] ZX Spectrum Runplay"
+    ],
+    "doc": [
+      "bAHGi5aWn9k",
+      "ZX Spectrum Jetpac - Game Deconstruction"
+    ]
+  },
+  "3|BBC Micro": {
+    "game": [
+      "9qOqT9TEHsM",
+      "Adventure - BBC Micro [Longplay]"
+    ],
+    "doc": [
+      "v1L3doT9B1Q",
+      "Hauser, Wilson and Furber: Acorn trio reunite for BBC Micro anniversary Q&A"
+    ]
+  },
+  "3|Sinclair ZX81": {
+    "doc": [
+      "SFAWHB2BKOg",
+      "People's Computer: Sinclair ZX81 - Computerphile"
+    ]
+  },
+  "3|The Hobbit": {
+    "game": [
+      "1VoZJx0PqqE",
+      "The Hobbit - on the ZX Spectrum 48K !! with Commentary"
+    ]
+  },
+  "3|Skool Daze": {
+    "game": [
+      "bljP8W_gE1g",
+      "SKOOL DAZE (1984) Walkthrough, ZX Spectrum"
+    ],
+    "doc": [
+      "Ry-UuRfUlUs",
+      "SKOOL DAZE SERIES - THE HISTORY & GAMES"
+    ]
+  },
+  "3|Atic Atac": {
+    "game": [
+      "XkESIpUfjVk",
+      "ATIC ATAC (ZX SPECTRUM - FULL GAME)"
+    ],
+    "doc": [
+      "hRxmLx4SBKA",
+      "ATIC ATAC - HISTORY & ALL VERSIONS"
+    ]
+  },
+  "3|Sabre Wulf": {
+    "game": [
+      "82ymIVEa4fk",
+      "SABRE WULF (1984) Walkthrough, ZX Spectrum"
+    ]
+  },
+  "3|Head over Heels": {
+    "game": [
+      "lCBKHtDaxro",
+      "Head over Heels - on the ZX Spectrum 48K !! with Commentary"
+    ]
+  },
+  "3|The Way of the Exploding Fist": {
+    "game": [
+      "1OX3RZtzr3E",
+      "The Way of the Exploding Fist (C64 Longplay)"
+    ]
+  },
+  "3|Football Manager": {
+    "game": [
+      "gm1_j9MgLBc",
+      "Football Manager (1982) - ZX Spectrum - Kevin Toms"
+    ],
+    "doc": [
+      "8tQ-D_PPDEE",
+      "Kevin Toms Talks. Episode 1 - The Origins of Football Manager"
+    ]
+  },
+  "3|The Lords of Midnight": {
+    "game": [
+      "jJnuG0-79cM",
+      "THE LORDS OF MIDNIGHT (1984) Walkthrough, ZX Spectrum"
+    ],
+    "doc": [
+      "-AxDM9C-PNY",
+      "Midnight Series 1 - Lords of Midnight Overview"
+    ]
+  },
+  "3|Exile": {
+    "game": [
+      "x5HPXE1l104",
+      "Exile - Top 85 Games for the BBC Micro (4)"
+    ]
+  },
+  "3|Magic Knight": {
+    "game": [
+      "RrLSOi3oSdU",
+      "FINDERS KEEPERS (1985) Walkthrough, ZX Spectrum"
+    ],
+    "doc": [
+      "8v-UI_H-jNM",
+      "Finders Keepers to Stormbringer: The Magic Knight Story With David Jones - The Retro Hour EP432"
+    ]
+  },
+  "3|Frankie Goes to Hollywood": {
+    "game": [
+      "M41fjOjBAMc",
+      "FRANKIE GOES TO HOLLYWOOD (1985) Walkthrough, ZX Spectrum"
+    ]
+  },
+  "3|Commodore 64": {
+    "game": [
+      "jqVXuBfEW-g",
+      "Commodore 64 Longplay [003] Turrican (EU)"
+    ],
+    "doc": [
+      "eadVGysLYPo",
+      "A Look at the Commodore 64 : The Ultimate C64 Documentary You've Been Waiting For!!!"
+    ]
+  },
+  "3|Impossible Mission": {
+    "game": [
+      "ivHFP3dJAkM",
+      "C64 Longplay - Impossible Mission (complete)"
+    ],
+    "doc": [
+      "CONnvbFBeE8",
+      "Impossible Mission: The Story of Epyx's Iconic Platform Game | Video Games Over Time"
+    ]
+  },
+  "3|The Last Ninja": {
+    "game": [
+      "FN3q6FKenDk",
+      "The Last Ninja Longplay (C64) [QHD]"
+    ],
+    "doc": [
+      "6ScsJ7h5qGY",
+      "The Last Ninja Full Interview"
+    ]
+  },
+  "3|Paradroid": {
+    "game": [
+      "LPeKTZ696i8",
+      "Paradroid - Commodore 64 Longplay - No Commentary"
+    ],
+    "doc": [
+      "6X-rHn2Qf00",
+      "'The Making of Paradroid'  Andrew Braybrook & Steve Turner Talk at Zzap! Live 2025 Event Kenilworth."
+    ]
+  },
+  "3|International Karate +": {
+    "game": [
+      "az5VmKIi7fs",
+      "IK+ Longplay (C64) [QHD]"
+    ],
+    "doc": [
+      "zRFZS9wzt7s",
+      "Creating International Karate & IK+ | Archer Maclean | The Gaming Chronicles"
+    ]
+  },
+  "3|Turrican": {
+    "game": [
+      "jqVXuBfEW-g",
+      "Commodore 64 Longplay [003] Turrican (EU)"
+    ],
+    "doc": [
+      "p8V3THiqNEY",
+      "Turrican: The Complete History | Retro Gaming Documentary"
+    ]
+  },
+  "3|Monty on the Run": {
+    "game": [
+      "VyOZldNK_o4",
+      "Monty on the Run Longplay (C64) [50 FPS]"
+    ]
+  },
+  "3|Creatures": {
+    "game": [
+      "JEHo7A4ydvE",
+      "Commodore 64 Longplay [018] Creatures (EU)"
+    ]
   }
 }
