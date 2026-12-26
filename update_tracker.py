@@ -19,7 +19,10 @@ for x in rows:
  if not g:x['Gameplay video']='Pending'
  x['Play in browser']='Not tested; omitted' 
  if rec.get('image'):
-  x['Image file']=rec['image'];x['Image licence']=rec['license']+' '+rec['licenseUrl'];x['Image credit']=rec['credit']+' / Wikimedia Commons '+rec['imageSource']+'; resized and cropped in display';x['Alt text']=rec['alt']
+  if rec.get('imageKind')=='illustration':
+   x['Image file']=rec['image']+' | cell '+str(rec['tile']+1)+' of '+str(rec.get('grid',4)**2);x['Image licence']='Original AI-assisted editorial illustration created for Gaming Turning Points';x['Image credit']='AI-assisted editorial illustration; not a historical photograph or game screenshot';x['Alt text']=rec['alt']
+  else:
+   x['Image file']=rec['image'];x['Image licence']=rec['license']+' '+rec['licenseUrl'];x['Image credit']=rec['credit']+' / Wikimedia Commons '+rec['imageSource']+'; resized and cropped in display';x['Alt text']=rec['alt']
  else:x['Image file']='Pending licensed image or original editorial illustration'
  for k in ['extra','extra2']:
   if rec.get(k):x['Fact source']+=' | '+rec[k]

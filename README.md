@@ -1,17 +1,17 @@
 # Gaming Turning Points
 
-Research in progress. This archive contains all 305 original case studies across 10 editions, including the two Atari and Amiga chapters. It uses the layout and styles from Matthew Batcheldor's Brand Turning Points site with his approved portrait and exact curator quote.
+Published at https://mattbatcheldor.github.io/gaming-turning-points/. This archive contains all 305 original case studies across 10 editions, including the two Atari and Amiga chapters. It uses the layout and styles from Matthew Batcheldor's Brand Turning Points site with his approved portrait and exact curator quote.
 
 ## Working method
 
 - `Cases.json` retains the supplied case text and curator memories.
-- `research.json` records selected media candidates and fresh source notes. Public metadata matches are not playback tests.
+- `research.json` records selected media candidates, case image provenance and fresh source notes. Public metadata matches are not playback tests.
 - `Case tracker.csv` is the audit trail for all 305 cases. Pending items and factual doubts are deliberately labelled. No browser play links are included until tested.
 - `generate.py` builds root, edition 02 through 10 and the complete index. `update_tracker.py` regenerates the tracker from the original CSV and research notes.
-- Licensed photographs carry attribution and license hyperlinks. The original photo files are stored locally; display cropping is acknowledged.
+- All 305 cases now have imagery: 148 licensed or public-domain images and 157 original AI-assisted editorial illustrations. Historical photographs have source links, individual attribution and licence details. Contextual photographs are captioned to identify their actual subject. Original illustrations are labelled, and are not historical photographs or game screenshots; distinct cells in compact WebP contact sheets are displayed with descriptive alt text. Images are stored locally for reliable delivery.
 
-## Release gate
+## Outstanding research
 
-Before public GitHub Pages launch, complete the gameplay and documentary checks, confirm reuse permissions or create original editorial illustrations, test any legitimate play links, finish the factual review and inspect phone and desktop layouts.
+Gameplay and documentary playback checks, legitimate browser-play testing and factual review remain in progress.
 
 No other Turning Points repository has been modified.
