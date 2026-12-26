@@ -1,0 +1,901 @@
+{
+  "E.T.: the game Atari buried": {
+    "game": [
+      "QmrQkQsM9FU",
+      "World of Longplays: Atari 2600 longplay"
+    ],
+    "doc": [
+      "NHXK2mKtu20",
+      "WIRED: excavation report"
+    ],
+    "fact": "The five-week schedule, 1983 burial and 2014 excavation are documented. Exact recovered count differs by source: the documentary estimate is about 1,300; Smithsonian reports 1,178. The quoted rights fee is reported rather than audited.",
+    "extra": "https://www.si.edu/sidedoor/ep-2-worst-video-game-ever",
+    "doubt": true,
+    "image": "assets/et-dig.jpg",
+    "credit": "taylorhatmaker",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14039327125).jpg",
+    "alt": "Workers excavating the Atari landfill at Alamogordo, New Mexico in 2014"
+  },
+  "Defender of the Crown": {
+    "game": [
+      "Y1qqoczc0m8",
+      "Amiga longplay"
+    ],
+    "doc": [
+      "5X6PsBlZbvE",
+      "Video Game Years: Defender of the Crown"
+    ],
+    "fact": "Source supports Cinemaware and Amiga release; the broader graphics comparison is editorial."
+  },
+  "Adventure's hidden room": {
+    "game": [
+      "XxgEYYIXRGk",
+      "Atari 2600 secret room demonstration"
+    ],
+    "doc": [
+      "EBp6SLC2Mlg",
+      "Warren Robinett interview published by Atari"
+    ],
+    "fact": "Core Easter egg story supported by the developer interview and the case source."
+  },
+  "Activision walks out": {
+    "doc": [
+      "Z-AocygBswI",
+      "PC Gaming Chronicles: David Crane interview"
+    ],
+    "fact": "The founding by former Atari developers is supported. Settlement details need further checking.",
+    "doubt": true
+  },
+  "Lemmings": {
+    "game": [
+      "AuiyFXMjGxA",
+      "AL82: Amiga longplay"
+    ],
+    "doc": [
+      "Ulx0WE8KnA4",
+      "Onaretrotip: making of Lemmings, developer interviews"
+    ],
+    "fact": "Developer, mechanics and ports supported. First-day sales figure still needs a specific source.",
+    "doubt": true
+  },
+  "Sensible World of Soccer": {
+    "game": [
+      "k8KTVlmty5c",
+      "Original 1994 Amiga gameplay"
+    ],
+    "doc": [
+      "L2Yiv4IOFQE",
+      "Jon Hare interview"
+    ],
+    "fact": "1994 release, playing and management combination, 1,500 teams and roughly 27,000 players supported."
+  },
+  "Pitfall!": {
+    "game": [
+      "pslbO6Fddhw",
+      "World of Longplays: Atari 2600"
+    ],
+    "docUrl": "https://www.gamedeveloper.com/design/video-i-pitfall-i-postmortem-the-making-of-an-atari-2600-classic",
+    "docCredit": "Game Developer: GDC postmortem",
+    "fact": "David Crane, Activision, Atari 2600 and game design supported. The annual sales figure needs closer checking.",
+    "doubt": true
+  },
+  "Another World": {
+    "game": [
+      "utrxk5_PeEY",
+      "Amiga longplay"
+    ],
+    "doc": [
+      "R8mlnIEMXNc",
+      "Eric Chahi interview"
+    ],
+    "fact": "1991 release, Chahi working largely alone over about two years and cinematic design supported."
+  },
+  "Cannon Fodder": {
+    "game": [
+      "1XUqK4l3VAU",
+      "Amiga longplay"
+    ],
+    "doc": [
+      "hBbNB39WdGs",
+      "Cannon Fodder: Complete History"
+    ],
+    "fact": "Amiga game identified; precise sequence of the poppy controversy and packaging change requires further checking.",
+    "doubt": true
+  },
+  "Populous": {
+    "game": [
+      "zC34gbbVM4w",
+      "Gameplay on an Amiga 1200"
+    ],
+    "doc": [
+      "VIaK6y5kdro",
+      "GDC classic game postmortem"
+    ],
+    "fact": "Bullfrog, god-game mechanics and over four million sales supported. Date of the sales figure not yet checked.",
+    "doubt": true
+  },
+  "Shadow of the Beast": {
+    "game": [
+      "y9BltSvKMlQ",
+      "Amiga longplay"
+    ],
+    "doc": [
+      "wKwu41lsfuE",
+      "Cult Games: development history"
+    ],
+    "fact": "1989 release and graphic showcase verified in source; exact scrolling layer count needs further checking.",
+    "doubt": true
+  },
+  "Amiga": {
+    "game": [
+      "xWn91xWlu3w",
+      "Platform example: Leander Amiga longplay"
+    ],
+    "doc": [
+      "ws3DJF7MbMU",
+      "Nostalgia Nerd: The Amiga Story"
+    ],
+    "fact": "1985 Commodore release, graphics and sound hardware and Atari ST competition supported."
+  },
+  "Speedball 2: Brutal Deluxe": {
+    "game": [
+      "ry_qLPOgIR8",
+      "Amiga longplay"
+    ],
+    "doc": [
+      "WiZj8_Y7_v8",
+      "Mike Montgomery: From Bedrooms to Billions interview clip"
+    ],
+    "fact": "Critical reputation supported; precise design and two-player claims need more detailed source review.",
+    "doubt": true
+  },
+  "Kick Off": {
+    "game": [
+      "Iv4vY3sRiQg",
+      "Original 1989 Amiga gameplay"
+    ],
+    "docUrl": "https://www.rmcretro.com/videos/kick-off-dino-dini-a-brief-history-part-1-vUZVZTHIAlc",
+    "docCredit": "The Retro Collective: Dino Dini, a brief history",
+    "fact": "Dino Dini and loose-ball control supported; rivalry with Sensible Soccer needs further contextual evidence.",
+    "doubt": true
+  },
+  "Worms": {
+    "doc": [
+      "lMZjptU64oI",
+      "Onaretrotip: making of Worms with development team"
+    ],
+    "fact": "Original 1995 game, Team17 and Andy Davidson supported. Five million by 2006 remains to be checked.",
+    "doubt": true
+  },
+  "The Settlers": {
+    "game": [
+      "iLTYtl1A6dc",
+      "Original Amiga longplay, missions 1 to 5"
+    ],
+    "fact": "Blue Byte economic mechanics, 1993 Amiga launch, and subsequent DOS port due to Amiga popularity supported."
+  },
+  "It Came from the Desert": {
+    "game": [
+      "w8LaMMSEs5Q",
+      "Amiga longplay"
+    ],
+    "doc": [
+      "kQu8cENKbAY",
+      "The Story of It Came From the Desert"
+    ],
+    "fact": "Cinemaware game and contemporary critical praise supported; the reputational interpretation is editorial."
+  },
+  "Wings": {
+    "game": [
+      "K5IJ06MR3SI",
+      "Amiga longplay, part one"
+    ],
+    "doc": [
+      "m-V-PaqvH9U",
+      "Kim Justice: Cinemaware retrospective"
+    ],
+    "fact": "Original title identified; diary and mission structure still needs a closer look.",
+    "doubt": true
+  },
+  "Atari Video Computer System": {
+    "game": [
+      "1RAE1GaNKqw",
+      "Platform example: Combat Atari 2600 playthrough"
+    ],
+    "docUrl": "https://media.ccc.de/v/28c3-4711-en-the_atari_2600_video_computer_system_the_ultimate_talk",
+    "docCredit": "Chaos Communication Congress: Atari 2600 VCS technical history",
+    "fact": "1977 VCS, swappable cartridges and prior Fairchild Channel F supported.",
+    "image": "assets/atari-video-computer-system.jpg",
+    "credit": "Wojciech Pędzich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Atari_2600_game_console.jpg",
+    "alt": "Atari 2600 console and controls"
+  },
+  "River Raid": {
+    "game": [
+      "pmPjsBDN9Xw",
+      "Atari 2600 gameplay"
+    ],
+    "doc": [
+      "S5JhIv4VOjs",
+      "River Raid procedural generation and development history"
+    ],
+    "fact": "Carol Shaw, Activision, scrolling game and fuel mechanics supported."
+  },
+  "Atari Lynx": {
+    "game": [
+      "6LUiYcovsi4",
+      "Platform example: RoadBlasters Atari Lynx"
+    ],
+    "doc": [
+      "iU4oobuYOHo",
+      "PatmanQC: Lynx history and games"
+    ],
+    "fact": "Epyx development and Atari launch supported; competitive causation needs source detail.",
+    "doubt": true,
+    "image": "assets/atari-lynx.png",
+    "credit": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Atari-Lynx-I-Handheld.jpg",
+    "alt": "Atari Lynx I handheld console"
+  },
+  "Atari Jaguar": {
+    "game": [
+      "k_G6IuNy3E8",
+      "Platform example: Jaguar game compilation"
+    ],
+    "doc": [
+      "Vpt1ypEPFkg",
+      "PatmanQC: Jaguar history and games"
+    ],
+    "fact": "64-bit marketing claim and commercial challenges supported; check 125,000 timing independently.",
+    "doubt": true,
+    "image": "assets/atari-jaguar.png",
+    "credit": "Bilby",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Atari_Jaguar_console.jpg",
+    "alt": "Atari Jaguar console"
+  },
+  "Atari ST": {
+    "game": [
+      "Rquvoj7ywvg",
+      "Platform example: Test Drive on Atari ST"
+    ],
+    "doc": [
+      "uVAf4x_tuRY",
+      "Computer Chronicles: 1985 Commodore Amiga and Atari ST"
+    ],
+    "fact": "1985 launch and Amiga rivalry supported; MIDI studio use needs additional specific verification.",
+    "doubt": true
+  },
+  "Dungeon Master": {
+    "game": [
+      "dhst1cUS6uw",
+      "Atari ST original longplay, part one"
+    ],
+    "doc": [
+      "l-fK2QTnpmg",
+      "Amiga retrospective: Dungeon Master"
+    ],
+    "fact": "FTL, real-time combat, sound and lighting, Atari ST best-selling status and later influence supported. Earlier real-time dungeon games existed."
+  },
+  "MIDI Maze": {
+    "game": [
+      "8hSoy1S43dw",
+      "Atari ST MIDI Maze 1 v1.0"
+    ],
+    "fact": "Atari ST title identified; MIDI networking and early deathmatch claim require a closer source check.",
+    "doubt": true
+  },
+  "Star Raiders": {
+    "game": [
+      "3_VDM8nC9sM",
+      "Original Atari 8-bit gameplay"
+    ],
+    "doc": [
+      "QfS7Tam-uY0",
+      "Atari Archive: Star Raiders console conversion history"
+    ],
+    "fact": "Neubauer and strategic map plus 3D combat supported; platform impact remains to be checked.",
+    "doubt": true
+  },
+  "Yars' Revenge": {
+    "game": [
+      "Ngr4Fat7KZw",
+      "Atari 2600 NTSC longplay"
+    ],
+    "docUrl": "https://www.gdcvault.com/play/1021865/Classic-Game-Postmortem-Yars",
+    "docCredit": "GDC classic game postmortem with Howard Scott Warshaw",
+    "fact": "Warshaw developed the game from a proposed Star Castle port, rearranging its gameplay; release and original game design supported."
+  },
+  "M.U.L.E.": {
+    "game": [
+      "3bdkOOfqBlg",
+      "Atari Vintage Players: Atari multiplayer longplay"
+    ],
+    "fact": "1983 Atari 8-bit release, Berry, multiplayer and supply and demand mechanics supported; specific designer endorsements require follow-up.",
+    "doubt": true
+  },
+  "Combat": {
+    "game": [
+      "fpcS-bCIATI",
+      "Atari 2600 two-player gameplay"
+    ],
+    "doc": [
+      "LNtI90yiOOU",
+      "Atari Archive: Combat history"
+    ],
+    "fact": "Bundling with most Atari 2600 consoles from 1977 to 1982 supported."
+  },
+  "Tempest 2000": {
+    "game": [
+      "8NVLXA05Lx8",
+      "Atari Jaguar longplay"
+    ],
+    "doc": [
+      "Vt8qjw0DDlU",
+      "Making of Tempest 2000: Jeff Minter panel"
+    ],
+    "fact": "1994 Jaguar release, Minter remake and critical reputation supported."
+  },
+  "You typed the game yourself": {
+    "fact": "Museum collection confirms BBC Micro type-in listings in period magazines. BBC Computer Literacy archive confirms public programming education. Curator memory is personal testimony, not independently verifiable.",
+    "extra": "https://www.computinghistory.org.uk/cgi/archive.pl?platform=BBC+Micro&type=Listing",
+    "extra2": "https://clp.bbcrewind.co.uk/"
+  },
+  "1|Asteroids": {
+    "game": [
+      "BgloG8yt-jA",
+      "Asteroids 1979 - Arcade Gameplay"
+    ],
+    "doc": [
+      "JiGjU-NnkfE",
+      "The History of Asteroids -Arcade Console documentary"
+    ],
+    "fact": "Atari, arcade release and designers identified; the initials and precedence claim needs closer verification.",
+    "doubt": true
+  },
+  "1|Missile Command": {
+    "game": [
+      "Y5kM4qGatjU",
+      "Arcade Longplay - Missile Command (1980) Atari"
+    ],
+    "doc": [
+      "q3UdHNa_CWw",
+      "Missile Command (Arcade, 1980) - Video Game Years History"
+    ],
+    "image": "assets/missile-command.png",
+    "credit": "driph",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Missile_Command_Arcade_cabinet.jpg",
+    "alt": "Missile Command arcade cabinet with trackball controls",
+    "fact": "Theurer, 1980 release, defending cities and Cold War context supported; ending wording needs verification.",
+    "doubt": true
+  },
+  "1|Paperboy": {
+    "game": [
+      "2q2yUw2VscU",
+      "Paperboy - Arcade Gameplay - Atari 1985 - HD"
+    ],
+    "doc": [
+      "0Hz_RdjL8Pw",
+      "Paperboy: The Complete History | Retro Gaming Documentary"
+    ],
+    "fact": "Atari's 1985 arcade release, newspaper delivery and handlebar controller supported.",
+    "doubt": false
+  },
+  "1|Gauntlet": {
+    "game": [
+      "GMpp6TBnmKM",
+      "Gauntlet [Arcade Longplay] (1985) Atari Games {rev 14}"
+    ],
+    "doc": [
+      "OL6mxUBdR8A",
+      "The History of Gauntlet arcade/console documentary"
+    ],
+    "fact": "Atari 1985 four-player cabinet supported; Ed Logg and extra coin mechanic need closer verification.",
+    "doubt": true
+  },
+  "1|Ikari Warriors": {
+    "game": [
+      "er0uLLUb_uc",
+      "Ikari Warriors Longplay (Arcade) [QHD]"
+    ],
+    "doc": [
+      "yTfYyS_4wJc",
+      "The History of the Ikari Warriors Trilogy - arcade console documentary"
+    ],
+    "fact": "The game and arcade commercial success confirmed; rotating joystick and two-player independent aiming need closer review.",
+    "doubt": true
+  },
+  "1|Mortal Kombat": {
+    "game": [
+      "gcfxTmw0Xmc",
+      "MORTAL KOMBAT (Midway - Arcade - 1992) Longplay"
+    ],
+    "doc": [
+      "kqIIFeRRSuc",
+      "The Making of Mortal Kombat - John Tobias Interview"
+    ],
+    "fact": "Supplied source covers the industry hearings; game mechanics, digitised actors and precise ESRB chronology require an additional source.",
+    "doubt": true
+  },
+  "1|Space Invaders": {
+    "game": [
+      "3XBVhoeKb8M",
+      "Space Invaders 1978 Arcade Original - Attract, gameplay & playthrough with cabinet artwork [4K60]"
+    ],
+    "doc": [
+      "p3zKkZggXsg",
+      "The Making of Space Invaders | Jordan H.J."
+    ],
+    "fact": "Nishikado, Taito, 1978 release, and custom hardware supported. Verify the home sales and tournament interpretation.",
+    "doubt": true
+  },
+  "1|Pac-Man": {
+    "game": [
+      "DRlQgdGLRP8",
+      "Arcade Longplay [1000] Pac-Man (World)"
+    ],
+    "doc": [
+      "HmKZu1gDkSU",
+      "Pac-Man (Arcade, 1980) - Video Game Years History"
+    ],
+    "fact": "Namco, 1980, Iwatani's intended audience and eating mechanic supported. Check the merchandise sales amount and date.",
+    "doubt": true
+  },
+  "1|Donkey Kong": {
+    "game": [
+      "6_WMJeAalGs",
+      "Donkey Kong | Longplay | Arcade Version | 1981"
+    ],
+    "doc": [
+      "MXEjH-qUELw",
+      "The History of Donkey Kong (Arcade) | The Game That Started It All | #ILeyItForYou"
+    ],
+    "fact": "Original arcade game identified. Converting cabinets, Jumpman and court ruling remain to be checked.",
+    "doubt": true
+  },
+  "1|Street Fighter II": {
+    "game": [
+      "9KLTSNjojrk",
+      "Street Fighter II - E. Honda (Arcade / 1991) 4K 60FPS"
+    ],
+    "doc": [
+      "USC6c9Dtak8",
+      "The Making of Street Fighter II"
+    ],
+    "fact": "Capcom's 1991 arcade fighter confirmed; combo origin and tournament influence need additional sourcing.",
+    "doubt": true
+  },
+  "1|Computer Space": {
+    "game": [
+      "YR7gmVpw6Io",
+      "Original Nutting Associates Computer Space (1971) gameplay"
+    ],
+    "doc": [
+      "3D9_icmvQvc",
+      "The First Arcade Video Game, Computer Space, 1971"
+    ],
+    "image": "assets/computer-space.png",
+    "credit": "Mbrickn",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Computer_Space_cabinet.jpg",
+    "alt": "Computer Space cabinet at the Game Changers exhibition",
+    "fact": "Original gameplay confirmed; sold unit estimate and founders' subsequent move need further checking.",
+    "doubt": true
+  },
+  "1|Twin Galaxies keeps score": {
+    "doc": [
+      "nSGiXO-XRTw",
+      "1982 LIFE Magazine/Twin Galaxies Documentary"
+    ],
+    "fact": "1983 national team and published tournament records supported; 1982 founding and magazine scoreboard chronology need further checking.",
+    "doubt": true
+  },
+  "1|Dragon's Lair": {
+    "game": [
+      "OOpedmBPg4U",
+      "Dragon's Lair (Arcade) 【Longplay】"
+    ],
+    "doc": [
+      "3bIxeYYSm-c",
+      "The Making of Dragons Lair"
+    ],
+    "fact": "1983 LaserDisc interactive film and subsequent success supported. Animation credit and first 50-cent claim need closer checking.",
+    "doubt": true
+  },
+  "1|Dance Dance Revolution": {
+    "game": [
+      "tjvGhsy6ukE",
+      "DanceDanceRevolution Ver.JAB (Arcade / 1998) - Gameplay"
+    ],
+    "doc": [
+      "OkiY6UEZBGc",
+      "Keeping Arcade Alive with Dance Dance Revolution"
+    ],
+    "fact": "1998 release and scoring system verified; exact dance-pad mechanics and scope of influence still to review.",
+    "doubt": true
+  },
+  "1|Defender": {
+    "game": [
+      "lWPAUjAZJfQ",
+      "Defender Longplay (Arcade) [QHD]"
+    ],
+    "doc": [
+      "0C3mgU3nbQc",
+      "Defender: The Story of an Arcade Legend With Eugene Jarvis - The Retro Hour EP75"
+    ],
+    "image": "assets/defender.jpg",
+    "credit": "MattGrommes",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Defender_control_panel_arcade.jpg",
+    "alt": "Defender arcade control panel",
+    "fact": "Williams's 1981 horizontally scrolling shooter confirmed; Jarvis, revenue ranking and influence need more specific review.",
+    "doubt": true
+  },
+  "1|Centipede": {
+    "game": [
+      "Wz-lPDdIK4w",
+      "Original CENTIPEDE (1981) Gameplay - Atari Arcade Classic Game"
+    ],
+    "doc": [
+      "EroNgxCsGk4",
+      "Indie Tech Talk 9: Talking about Centipede +30 with Dona Bailey (FULL VERSION)"
+    ],
+    "image": "assets/centipede.jpg",
+    "credit": "Rob Boudon",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Centipede-Cabinet-close-up-track-ball.jpg",
+    "alt": "Centipede arcade screen and trackball",
+    "fact": "Bailey and Logg, 1981 release, female player popularity supported; check the 1982 estimate of half of players.",
+    "doubt": true
+  },
+  "1|OutRun": {
+    "game": [
+      "N2Nbfhy5uzs",
+      "OUT RUN (Sega - Arcade - 1986) Longplay"
+    ],
+    "doc": [
+      "YjsKmlR5sxI",
+      "The history of Outrun - arcade documentary"
+    ],
+    "fact": "1986 Sega/Yu Suzuki, motion simulator cabinet and selectable soundtrack supported.",
+    "doubt": false
+  },
+  "1|Virtua Fighter": {
+    "game": [
+      "h52YnxpDPOI",
+      "Virtua Fighter - Arcade SEGA Model 1 - Arcade playthrough as Akira"
+    ],
+    "doc": [
+      "YXm_h7n7-Dk",
+      "【日本語字幕あり】バーチャファイターヒストリー映像／第1弾『Virtua Fighter』"
+    ],
+    "fact": "1993 Sega AM2 arcade release and success supported; first full 3D fighter and Sony staff claims need further corroboration.",
+    "doubt": true
+  },
+  "1|Frogger": {
+    "game": [
+      "1i3FgC_97VU",
+      "Arcade Longplay - Frogger (1981) Sega"
+    ],
+    "doc": [
+      "Xytsu2oxLPo",
+      "The History of Frogger arcade documentary"
+    ],
+    "fact": "1981 Konami development and Sega publishing, frog-crossing mechanics supported; $135m cabinet sales need source detail.",
+    "doubt": true
+  },
+  "1|Pole Position": {
+    "game": [
+      "FFs1Xc82Q0U",
+      "Arcade Game: Pole Position (1982 Namco/Atari)"
+    ],
+    "doc": [
+      "jFczIiPWj7E",
+      "Pole Position (Arcade, 1982) - Video Game Years History"
+    ],
+    "fact": "1982 Namco and commercial success confirmed; Fuji Speedway and timed starting position need closer checking.",
+    "doubt": true
+  },
+  "1|Gun Fight": {
+    "game": [
+      "NrkySVIdeCI",
+      "Gun Fight - (1975) - Arcade - gameplay HD"
+    ],
+    "fact": "Taito's Western Gun and Midway version confirmed; processor milestone remains to be verified.",
+    "doubt": true
+  },
+  "1|Breakout": {
+    "game": [
+      "AMUv8KvVt08",
+      "Breakout - (1976) - Arcade - gameplay HD"
+    ],
+    "doc": [
+      "17eUExffa5w",
+      "How Steve Wozniak Created Breakout"
+    ],
+    "fact": "1976 Atari release, Pong influence, single-player brick-clearing setup and designers supported.",
+    "doubt": false
+  },
+  "1|Death Race": {
+    "game": [
+      "aBBtt72aJLA",
+      "Arcade Game: Death Race (1976 Exidy) [Re-Uploaded]"
+    ],
+    "fact": "Original arcade game identified in source; exact design change and controversy need review.",
+    "doubt": true
+  },
+  "1|Night Driver": {
+    "game": [
+      "MK_pwMItCPM",
+      "Night Driver - Arcade - Original 1st Person Driving Game (Atari 1976)"
+    ],
+    "doc": [
+      "QNk52A0dWto",
+      "Night Driver: Atari Archive Episode 37"
+    ],
+    "fact": "1976 Atari first-person racing and qualified early real-time first-person graphics claim supported.",
+    "doubt": false
+  },
+  "1|Galaxian": {
+    "game": [
+      "YRk_ulZ8MMY",
+      "Galaxian - Namco 1979 Arcade - Attract, Gameplay & Playthrough [4K60]"
+    ],
+    "doc": [
+      "BUPl0uCGFuA",
+      "Galaxian (1979) - NAMCO MUSEUM of ART Episode 1 (EN Subtitles)"
+    ],
+    "fact": "1979 Namco response to Space Invaders supported; RGB/sprite and first major hit claims need specific follow-up.",
+    "doubt": true
+  },
+  "1|Galaga": {
+    "game": [
+      "dvjapcHsqXY",
+      "🎮🕹️👉Galaga (1981) - Gameplay Arcade"
+    ],
+    "doc": [
+      "4LLzJkvQBe0",
+      "The History of GALAGA | Retro Arcade Documentary"
+    ],
+    "fact": "1981 Namco sequel to Galaxian and core game mechanic supported; relative commercial success needs closer checking.",
+    "doubt": true
+  },
+  "1|Robotron: 2084": {
+    "game": [
+      "l800GL6NQPY",
+      "Arcade Game: Robotron 2084 (1982 Williams)"
+    ],
+    "doc": [
+      "9JcyRHllS6Y",
+      "The History of Robotron 2084 - arcade console documentary"
+    ],
+    "fact": "1982 Williams, Jarvis and DeMar, twin-stick shooter design supported.",
+    "doubt": false
+  },
+  "1|Tempest": {
+    "game": [
+      "AMto2HJJSSA",
+      "1981 Atari Tempest Arcade Video Gameplay HD"
+    ],
+    "doc": [
+      "RqTdDEVWj3A",
+      "The History of Tempest - arcade/console documentary"
+    ],
+    "fact": "Original game development source identified; colour-vector display and first starting-level-choice claim need further verification.",
+    "doubt": true
+  },
+  "1|Q*bert": {
+    "game": [
+      "1Y0bYUldksE",
+      "Q*bert [Arcade Longplay] (1982) Konami"
+    ],
+    "doc": [
+      "FhkLfz0GKYU",
+      "Classic Game Postmortem: 'Q*bert'"
+    ],
+    "fact": "1982 Gottlieb, isometric cube puzzle and character supported; merchandise and company sales ranking remain to check.",
+    "doubt": true
+  },
+  "1|Zaxxon": {
+    "game": [
+      "uXryAKDD2cE",
+      "Zaxxon - Sega Arcade - 1981"
+    ],
+    "doc": [
+      "255ITunaH3k",
+      "The Art of Video Games: \"Zaxxon\" Exhibition Video"
+    ],
+    "fact": "1981 Sega arcade and isometric perspective supported; first television advertisement requires follow-up.",
+    "doubt": true
+  },
+  "1|Dig Dug": {
+    "game": [
+      "emJHrI6GVTg",
+      "Arcade Longplay - DigDug (1982) Namco"
+    ],
+    "doc": [
+      "8eUtv0O43lA",
+      "Dig Dug (Arcade, 1982) - Video Game Years History"
+    ],
+    "fact": "1982 Namco and tunnel-digging mechanics supported; worldwide success needs separate reception evidence.",
+    "doubt": true
+  },
+  "1|Joust": {
+    "game": [
+      "XxnMG_e_7Ug",
+      "Arcade Longplay - Joust (1982) Williams"
+    ],
+    "doc": [
+      "Q47wdgi8MHg",
+      "John Newcomer - Creator of Joust | TechJesse Interview #32"
+    ],
+    "fact": "1982 Williams, two-player co-operative design and John Newcomer supported.",
+    "doubt": false
+  },
+  "1|Track & Field": {
+    "game": [
+      "Cq03PSmgeSY",
+      "Track & Field Longplay (Arcade) [QHD]"
+    ],
+    "doc": [
+      "AUh2EeLIv4I",
+      "The History of Track and Field - Arcade documentary"
+    ],
+    "fact": "Konami, 1983 arcade sports events and Olympics licence supported. Million-player figure requires source detail.",
+    "doubt": true
+  },
+  "1|Xevious": {
+    "game": [
+      "W0uoQTMnzs4",
+      "Arcade Longplay [967] Xevious"
+    ],
+    "doc": [
+      "IwwVxOCH6aI",
+      "Xevious (1983) - NAMCO MUSEUM of ART Episode 2 (EN Subtitles)"
+    ],
+    "fact": "1983 wide release, Namco, Scramble rivalry, detailed setting and vertical scrolling supported.",
+    "doubt": false
+  },
+  "1|Marble Madness": {
+    "game": [
+      "SGmEjC7IAsM",
+      "Marble Madness [Arcade Longplay] (1984) Atari Games"
+    ],
+    "docUrl": "https://www.gamedeveloper.com/design/video-the-making-of-1984-s-i-marble-madness-i-",
+    "docCredit": "Game Developer: making of Marble Madness",
+    "fact": "1984 Mark Cerny and Atari isometric trackball game supported; precise C and stereo sound milestones need further review.",
+    "doubt": true
+  },
+  "1|Punch-Out!!": {
+    "game": [
+      "LbTNK8YnB-k",
+      "Punch-Out!! (Arcade) 【Longplay】"
+    ],
+    "doc": [
+      "XAwM-lCI4YU",
+      "The Story of Punch-Out!!"
+    ],
+    "fact": "Arcade wireframe boxer supported; dual-screen design and 1984 US revenue ranking require closer review.",
+    "doubt": true
+  },
+  "1|Hang-On": {
+    "game": [
+      "4BCbNlmgC8U",
+      "HANG-ON (Sega - Arcade - 1985)"
+    ],
+    "doc": [
+      "fkJcXlEogSU",
+      "Hang-On (Arcade) - Video Game Years 1985"
+    ],
+    "fact": "1985 Yu Suzuki and physical motorcycle cabinet supported; 16-bit precedence and scaling details need further checking.",
+    "doubt": true
+  },
+  "1|Double Dragon": {
+    "game": [
+      "EfKRRoeYR2g",
+      "DOUBLE DRAGON (Taito - Arcade - 1987) Longplay"
+    ],
+    "doc": [
+      "Ex22iGhSTQ0",
+      "Double Dragon (Arcade, 1987) - Video Game Years History"
+    ],
+    "fact": "1987 Technos/Taito release, Renegade lineage and brawler design supported; co-operative influence is interpretive.",
+    "doubt": true
+  },
+  "1|R-Type": {
+    "game": [
+      "6jXn1ZpfJVk",
+      "R-TYPE (Irem - Arcade - 1987) Longplay"
+    ],
+    "doc": [
+      "FzykmkT-eV8",
+      "The History of R-TYPE - Arcade console documentaryアール・タイプ A タイプ"
+    ],
+    "fact": "1987 Irem release and Force device supported; charge mechanics and critical difficulty claims need further review.",
+    "doubt": true
+  },
+  "1|Bubble Bobble": {
+    "game": [
+      "kTR0xqRCfUk",
+      "Bubble Bobble Longplay (Arcade) [60 FPS]"
+    ],
+    "fact": "1986 Taito original and long-running series supported. Specific two-player bubble mechanics need game-specific source.",
+    "doubt": true
+  },
+  "1|After Burner": {
+    "game": [
+      "pSvxN7nMNwo",
+      "After Burner - Arcade Full Playthrough - SEGA 1987 HD"
+    ],
+    "doc": [
+      "_16S-_hZWXs",
+      "After Burner: The Complete History | RETRO GAMING DOCUMENTARY"
+    ],
+    "fact": "1987 Sega-published F-14 flight game and 18 stages supported; physical cabinet experience is an editorial interpretation.",
+    "doubt": false
+  },
+  "1|NBA Jam": {
+    "game": [
+      "dAUUCY1gX84",
+      "NBA Jam - Arcade - LongPlay - Midway - 1993"
+    ],
+    "doc": [
+      "NU12_OWH7bA",
+      "How NBA JAM Became A Billion-Dollar Slam Dunk | War Stories | Ars Technica"
+    ],
+    "fact": "1993 Midway, NBA licence and exaggerated arcade basketball concept supported.",
+    "doubt": false
+  },
+  "1|Daytona USA": {
+    "game": [
+      "X1V_2pvlAiE",
+      "Daytona USA Longplay (Arcade) [4K]"
+    ],
+    "doc": [
+      "dMV9O0RHD_o",
+      "Daytona USA: The Complete History | RETRO GAMING DOCUMENTARY"
+    ],
+    "fact": "1994 Sega AM2 and texture-mapped Model 2 hardware confirmed; adaptive opposition and revenue ranking need further review.",
+    "doubt": true
+  },
+  "1|Time Crisis": {
+    "game": [
+      "zWnFwJXOnAg",
+      "Time Crisis (Arcade) 【Longplay】"
+    ],
+    "fact": "Supplied source includes PlayStation adaptation; original arcade pedal feature requires further verification.",
+    "doubt": true
+  },
+  "1|Beatmania": {
+    "game": [
+      "sQ8trfLyWu0",
+      "beatmania (Arcade / 1997) - Gameplay"
+    ],
+    "doc": [
+      "vuc_Wuv5tyQ",
+      "Beatmania, which created the grammar of modern rhythm games"
+    ],
+    "fact": "Key and turntable inputs and timing mechanic supported; Bemani naming and influence need further source review.",
+    "doubt": true
+  },
+  "1|Lunar Lander": {
+    "game": [
+      "Cp35KgO84OI",
+      "Arcade Longplay - Lunar Lander (1979) by Atari"
+    ],
+    "fact": "Atari development and prior home game confirmed; first vector game and zoom details require closer verification.",
+    "doubt": true
+  }
+}
