@@ -40,7 +40,8 @@ def media(c,prefix,small=False):
   if r.get('imageKind')=='illustration':
    tile=r['tile']; grid=r.get('grid',4); x=(tile%grid)*100/(grid-1); y=(tile//grid)*100/(grid-1)
    return f'<span class="editorial-tile" role="img" aria-label="AI-assisted editorial illustration: {esc(alt)}" title="AI-assisted editorial illustration"><span class="editorial-image" aria-hidden="true" style="background-image:url(&quot;{prefix}{esc(m)}&quot;);background-position:{x:.5f}% {y:.5f}%;background-size:{grid*100}% {grid*100}%"></span></span>'
-  return f'<img src="{prefix}{esc(m)}" alt="{esc(alt)}" loading="lazy" decoding="async">'
+  fit=' class="archive-contained"' if r.get("imageFit")=="contain" else ''
+  return f'<img{fit} src="{prefix}{esc(m)}" alt="{esc(alt)}" loading="lazy" decoding="async">'
  return '<span class="image-pending" aria-label="Image not yet sourced">Image pending</span>'
 def links(c,r):
  a=[]
@@ -54,7 +55,7 @@ def credit(r,cls='image-credit'):
  if not r.get('image'):return ''
  if r.get('imageKind')=='illustration':
   return f'<p class="{cls}"><strong>AI-assisted editorial illustration.</strong> {esc(r["alt"])}. Created for this archive; not an original game screenshot or historical photograph.</p>'
- return f'<p class="{cls}">{esc(r.get("imageType","Photograph"))}: {esc(r.get("alt",""))}. <a href="{esc(r["imageSource"])}">{esc(r["credit"])} / Wikimedia Commons</a> · <a href="{esc(r["licenseUrl"])}">{esc(r["license"])}</a>. Resized and cropped in display.</p>'
+ return f'<p class="{cls}">{esc(r.get("imageType","Photograph"))}: {esc(r.get("alt",""))}. <a href="{esc(r["imageSource"])}">{esc(r["credit"])} / {esc(r.get("imageProvider","Wikimedia Commons"))}</a> · <a href="{esc(r["licenseUrl"])}">{esc(r["license"])}</a>. {"Scaled to fit; full photograph displayed." if r.get("imageFit")=="contain" else "Resized and cropped in display."}</p>'
 def card(c,prefix,edition):
  r=getr(c); f=r.get('fact','Independent factual review pending. Original source retained.')
  rows=''.join(f'<h3>{esc(k)}</h3><p>{esc(v)}</p>' for k,v in c['rows'])

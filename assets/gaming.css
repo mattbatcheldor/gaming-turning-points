@@ -23,3 +23,6 @@
 /* Show the whole cartridge rather than crop its title at narrow widths. */
 .feature-art.feature-art--artifact{background:#e7dfd1}
 .feature-art.feature-art--artifact img{object-fit:contain;object-position:center}
+
+/* Preserve full archival portraits and scans without stretching or cropping cabinet signage. */
+.case-thumbnail img.archive-contained,.film-frame img.archive-contained,.feature-art img.archive-contained{object-fit:contain;object-position:center;background:#e8e4d9}
