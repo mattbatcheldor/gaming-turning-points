@@ -1,0 +1,20 @@
+{
+  "0": {
+    "image": "assets/et-cartridge.png",
+    "alt": "Close-up of an original Atari 2600 E.T. the Extra-Terrestrial game cartridge",
+    "credit": "Miguelon756-5303",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Atari_E.T._the_Extra-Terrestrial_Cartridge.png",
+    "fit": "contain"
+  },
+  "index": {
+    "image": "assets/et-display-1280.jpg",
+    "alt": "An E.T. game cartridge recovered from the Atari landfill, exhibited with an Atari console and certificate of authenticity in Osaka in 2015",
+    "credit": "Sakumata",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Atari_VCS_ET_201501.jpg",
+    "fit": "cover"
+  }
+}

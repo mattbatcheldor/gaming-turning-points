@@ -19,3 +19,7 @@
 .film-frame>.editorial-tile::after{content:"AI-assisted illustration";position:absolute;bottom:.4rem;left:.4rem;padding:.24rem .35rem;background:#fffdf7eb;color:#171914;font:700 .62rem/1.2 Arial,sans-serif}
 .screen-credit{font-size:.7rem;line-height:1.35;color:var(--muted);margin:.35rem 0 .65rem}
 .screen-credit a{font-size:inherit}
+
+/* Show the whole cartridge rather than crop its title at narrow widths. */
+.feature-art.feature-art--artifact{background:#e7dfd1}
+.feature-art.feature-art--artifact img{object-fit:contain;object-position:center}
