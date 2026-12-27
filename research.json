@@ -368,7 +368,8 @@
     "imageKind": "licensed",
     "imageType": "Photograph",
     "imageFileTitle": "File:Del Tilt al Byte - 8.jpeg",
-    "imageFit": "contain"
+    "imageFit": "contain",
+    "extra": "https://www.denofgeek.com/games/first-video-game-high-score-invented-history"
   },
   "1|Missile Command": {
     "game": [
@@ -540,7 +541,8 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Steve_Wiebe_playing_Donkey_Kong.jpg",
     "imageFileTitle": "File:Steve Wiebe playing Donkey Kong.jpg",
-    "imageFit": "contain"
+    "imageFit": "contain",
+    "extra": "https://en.wikipedia.org/wiki/Universal_City_Studios,_Inc._v._Nintendo_Co.,_Ltd"
   },
   "1|Street Fighter II": {
     "game": [
@@ -1408,7 +1410,8 @@
     "imageKind": "licensed",
     "imageType": "Photograph",
     "imageFileTitle": "File:Signed Pong Cabinet.jpg",
-    "imageFit": "contain"
+    "imageFit": "contain",
+    "extra": "https://computerhistory.org/blog/50-years-of-fun-with-pong/"
   },
   "0|The Oregon Trail": {
     "doc": [
