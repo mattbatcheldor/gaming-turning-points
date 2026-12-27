@@ -18,12 +18,9 @@ for x in rows:
  if doc or docurl:x['Documentary or story video']+=' | metadata/publisher page checked; playback not tested'
  if not g:x['Gameplay video']='Pending'
  x['Play in browser']='Not tested; omitted' 
- if rec.get('image'):
-  if rec.get('imageKind')=='illustration':
-   x['Image file']=rec['image']+' | cell '+str(rec['tile']+1)+' of '+str(rec.get('grid',4)**2);x['Image licence']='Original AI-assisted editorial illustration created for Gaming Turning Points';x['Image credit']='AI-assisted editorial illustration; not a historical photograph or game screenshot';x['Alt text']=rec['alt']
-  else:
-   x['Image file']=rec['image'];x['Image licence']=rec['license']+' '+rec['licenseUrl'];x['Image credit']=rec['credit']+' / '+rec.get('imageProvider','Wikimedia Commons')+' '+rec['imageSource']+('; scaled to fit; full photograph displayed' if rec.get('imageFit')=='contain' else '; resized and cropped in display');x['Alt text']=rec['alt']
- else:x['Image file']='Pending licensed image or original editorial illustration'
+ if rec.get('image') and rec.get('imageKind')!='illustration':
+  x['Image file']=rec['image'];x['Image licence']=rec['license']+' '+rec['licenseUrl'];x['Image credit']=rec['credit']+' / '+rec.get('imageProvider','Wikimedia Commons')+' '+rec['imageSource']+('; scaled to fit; full photograph displayed' if rec.get('imageFit')=='contain' else '; resized and cropped in display');x['Alt text']=rec['alt']
+ else:raise ValueError('No sourced image for '+x['Case'])
  for k in ['extra','extra2']:
   if rec.get(k):x['Fact source']+=' | '+rec[k]
  x['Fact check result']=('Source review; further checking required: ' if rec.get('doubt') else 'Core claim reviewed; interpretive wording not rated: ')+fact if fact else 'Fresh review pending; original source retained'
