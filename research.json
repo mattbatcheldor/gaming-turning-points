@@ -420,16 +420,15 @@
     ],
     "fact": "Atari 1985 four-player cabinet supported; Ed Logg and extra coin mechanic need closer verification.",
     "doubt": true,
-    "image": "assets/cases/sheet-02.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 10,
-    "grid": 4,
-    "alt": "Four adventure items and a torch in a medieval dungeon",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/1-gauntlet-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "A Gauntlet arcade machine, the four-player cabinet central to the game's cooperative design",
+    "credit": "Sebastian Grünwald",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gauntlet_Arcade_Machine.jpg",
+    "imageFileTitle": "File:Gauntlet Arcade Machine.jpg"
   },
   "1|Ikari Warriors": {
     "game": [
@@ -527,16 +526,15 @@
     ],
     "fact": "Original arcade game identified. Converting cabinets, Jumpman and court ruling remain to be checked.",
     "doubt": true,
-    "image": "assets/cases/sheet-03.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 11,
-    "grid": 4,
-    "alt": "A row of unused early arcade cabinets in a dim 1980s repair warehouse",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/1-donkey-kong-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "Steve Wiebe playing Donkey Kong at the Kong Off 3 competition in Denver",
+    "credit": "Datagod",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Steve_Wiebe_playing_Donkey_Kong.jpg",
+    "imageFileTitle": "File:Steve Wiebe playing Donkey Kong.jpg"
   },
   "1|Street Fighter II": {
     "game": [
@@ -549,16 +547,15 @@
     ],
     "fact": "Capcom's 1991 arcade fighter confirmed; combo origin and tournament influence need additional sourcing.",
     "doubt": true,
-    "image": "assets/cases/sheet-03.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 12,
-    "grid": 4,
-    "alt": "Two players' hands gripping the two joysticks on the same vintage arcade control panel",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/1-street-fighter-ii-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "A Street Fighter II arcade cabinet",
+    "credit": "John Turner",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Street_Fighter_II_arcade_machine.jpg",
+    "imageFileTitle": "File:Street Fighter II arcade machine.jpg"
   },
   "1|Computer Space": {
     "game": [
@@ -628,16 +625,15 @@
     ],
     "fact": "1998 release and scoring system verified; exact dance-pad mechanics and scope of influence still to review.",
     "doubt": true,
-    "image": "assets/cases/sheet-03.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 14,
-    "grid": 4,
-    "alt": "Dancers' trainers stepping onto a generic four-direction illuminated floor dance pad",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/1-dance-dance-revolution-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "A Dance Dance Revolution 4thMix Plus arcade machine, including its dance platform",
+    "credit": "Poiuyt Man (English Wikipedia)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Dance_Dance_Revolution_4thMix_Plus_arcade_machine.jpg",
+    "imageFileTitle": "File:Dance Dance Revolution 4thMix Plus arcade machine.jpg"
   },
   "1|Defender": {
     "game": [
@@ -707,16 +703,15 @@
     ],
     "fact": "1993 Sega AM2 arcade release and success supported; first full 3D fighter and Sony staff claims need further corroboration.",
     "doubt": true,
-    "image": "assets/cases/sheet-03.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 15,
-    "grid": 4,
-    "alt": "Two generic faceted low-poly mannequin figures facing off in a simple abstract arena, sculptural not a screenshot",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/1-virtua-fighter-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A Sega Model 1 CPU board, from the arcade hardware platform behind Virtua Fighter",
+    "credit": "htomari",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:SEGA_Model-1_CPU_Board_(50696088478).jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:SEGA_Model-1_CPU_Board_(50696088478).jpg",
+    "imageFileTitle": "File:SEGA Model-1 CPU Board (50696088478).jpg"
   },
   "1|Frogger": {
     "game": [
@@ -980,16 +975,15 @@
     ],
     "fact": "1982 Namco and tunnel-digging mechanics supported; worldwide success needs separate reception evidence.",
     "doubt": true,
-    "image": "assets/cases/sheet-04.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 6,
-    "grid": 4,
-    "alt": "A cross-section of layered soil with meandering tunnels and a spade, realistic geological model",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/1-dig-dug-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "A Namco multi-game arcade cabinet featuring Pac-Man, Rally X and Dig Dug at the Musée Mécanique",
+    "credit": "User:Piotrus",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_M%C3%A9canique_183.JPG",
+    "imageFileTitle": "File:Musée Mécanique 183.JPG"
   },
   "1|Joust": {
     "game": [
@@ -1152,16 +1146,15 @@
     ],
     "fact": "1987 Irem release and Force device supported; charge mechanics and critical difficulty claims need further review.",
     "doubt": true,
-    "image": "assets/cases/sheet-04.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 12,
-    "grid": 4,
-    "alt": "A small original generic spacecraft against the shadow of a vast organic-looking space structure",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/1-r-type-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "An R-Type arcade game machine",
+    "credit": "Kriplozoik",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:R-Type_video_game_machine.jpg",
+    "imageFileTitle": "File:R-Type video game machine.jpg"
   },
   "1|Bubble Bobble": {
     "game": [
@@ -1291,16 +1284,15 @@
     ],
     "fact": "Atari development and prior home game confirmed; first vector game and zoom details require closer verification.",
     "doubt": true,
-    "image": "assets/cases/sheet-02.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 14,
-    "grid": 4,
-    "alt": "An original lunar landing vehicle on the moon, representing the physics-based arcade game",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/1-lunar-lander-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A DEC GT40 graphics terminal running Jack Burness’s earlier Moonlander game, photographed at the Vintage Computer Festival in 1999",
+    "credit": "Brouhaha (English Wikipedia)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:GT40_Lunar_Lander.jpg",
+    "imageFileTitle": "File:GT40 Lunar Lander.jpg"
   },
   "0|Nimrod": {
     "doc": [
@@ -1429,16 +1421,15 @@
       "jBSwCookaSA",
       "Video Game Years: Rogue and roguelikes"
     ],
-    "image": "assets/cases/sheet-04.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 15,
-    "grid": 4,
-    "alt": "Early computer terminal displaying abstract ASCII-like marks in green, with dice and dungeon floor plan",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/0-rogue-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Archival software documentation",
+    "alt": "The Rogue manual displayed in a 4.3 BSD Unix terminal emulator, rather than a gameplay screenshot",
+    "credit": "Huihermit",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:4.3_BSD_UWisc_VAX_Emulation_Rogue_Manual.png",
+    "imageFileTitle": "File:4.3 BSD UWisc VAX Emulation Rogue Manual.png"
   },
   "0|Maze War": {
     "doc": [
@@ -1479,48 +1470,45 @@
       "qIOXPabKdNc",
       "Video Game History Project: Bertie the Brain"
     ],
-    "image": "assets/cases/sheet-11.webp",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence",
-    "alt": "A fictional room-size 1950s exhibition computer installation with illuminated lamps",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 3,
-    "grid": 2
+    "image": "assets/cases/0-bertie-the-brain-archive.webp",
+    "credit": "Josef Kates",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Additron_Tube_schematic.png",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Additron_Tube_schematic.png",
+    "alt": "Josef Kates's original Additron patent diagram; the technology behind Bertie the Brain, not a photograph of the game",
+    "imageKind": "licensed",
+    "imageType": "Patent diagram",
+    "imageFileTitle": "File:Additron Tube schematic.png"
   },
   "0|OXO": {
     "game": [
       "vCTRWD3DFsA",
       "Original 1952 code in EDSAC emulator"
     ],
-    "image": "assets/cases/sheet-11.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 0,
-    "grid": 2,
-    "alt": "A 1950s laboratory computer and circular cathode-ray tube with a simple noughts-and-crosses grid",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/0-oxo-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "The original EDSAC I computer at Cambridge in June 1948, the machine later used to create OXO",
+    "credit": "University of Cambridge Computer Laboratory",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:EDSAC_(19).jpg",
+    "imageFileTitle": "File:EDSAC (19).jpg"
   },
   "0|Hamurabi": {
     "game": [
       "CiI9goXKhdo",
       "PDP-8 Hamurabi demonstration"
     ],
-    "image": "assets/cases/sheet-11.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 1,
-    "grid": 2,
-    "alt": "An ancient cuneiform tablet and grain beside a vintage paper teletype terminal",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/0-hamurabi-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A DEC PDP-8/I computer with a teletype and punched-paper tape reader, showing the kind of hardware used by early text games",
+    "credit": "Hans Otto-Meyer",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:E03-data_acquisition.jpg",
+    "imageFileTitle": "File:E03-data acquisition.jpg"
   },
   "0|Colossal Cave Adventure": {
     "doc": [
@@ -1564,16 +1552,15 @@
     "fact": "Supplied year is 1977, but the British Legends historical account dates original development to around 1978 at Essex University. Check date before changing case.",
     "extra": "https://airy.british-legends.com/CMS/about-mud1-bl/history",
     "doubt": true,
-    "image": "assets/cases/sheet-01.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 6,
-    "grid": 4,
-    "alt": "A vintage computer terminal with abstract glowing text",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/0-mud1-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "Richard Bartle, co-creator of MUD1, photographed in 2011",
+    "credit": "J. G. Bartle",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:RichardBartle2011.jpg",
+    "imageFileTitle": "File:RichardBartle2011.jpg"
   },
   "0|The 1983 crash": {
     "doc": [
@@ -1610,16 +1597,15 @@
       "Yo8mrNPr_3o",
       "Original PLATO Empire game demonstration"
     ],
-    "image": "assets/cases/sheet-05.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 0,
-    "grid": 4,
-    "alt": "Several green-screen computers linked in a university computer lab with abstract star symbols",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/0-empire-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A PLATO V terminal in 1981 at Johns Hopkins University, illustrating the networked computer system on which Empire originated",
+    "credit": "Mtnman79",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Platovterm1981.jpg",
+    "imageFileTitle": "File:Platovterm1981.jpg"
   },
   "3|You typed the game yourself": {
     "fact": "Museum collection confirms BBC Micro type-in listings in period magazines. BBC Computer Literacy archive confirms public programming education. Curator memory is personal testimony, not independently verifiable.",
@@ -1629,16 +1615,15 @@
       "qXAubRZ-qjw",
       "1985: Making TEXT ADVENTURE Games | Micro Live | Retro Gaming | BBC Archive"
     ],
-    "image": "assets/cases/sheet-01.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 0,
-    "grid": 4,
-    "alt": "Typing a programme into a vintage microcomputer from a printed listing",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/3-you-typed-the-game-yourself-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "Psion Horizons on cassette for the ZX Spectrum, showing how software was distributed to home computer users",
+    "credit": "Nico Kaiser",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Psion_Horizons_for_ZX_Spectrum_cassette.jpg",
+    "imageFileTitle": "File:Psion Horizons for ZX Spectrum cassette.jpg"
   },
   "3|Manic Miner": {
     "game": [
@@ -1684,16 +1669,15 @@
       "nq2n6Nk_Jmc",
       "Stryker's Run - Top 85 Games for the BBC Micro (13)"
     ],
-    "image": "assets/cases/sheet-05.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 2,
-    "grid": 4,
-    "alt": "An original 1980s science-fiction landscape with angular bunkers, an old computer keyboard in foreground",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/3-stryker-s-run-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "The creators of the BBC Micro with the computer in 2012, the platform on which Stryker's Run debuted",
+    "credit": "Trevor Johnson",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:BBC_Micro_creators_with_micro_in_2012.jpg",
+    "imageFileTitle": "File:BBC Micro creators with micro in 2012.jpg"
   },
   "3|ZX Spectrum": {
     "doc": [
@@ -1770,16 +1754,15 @@
       "yqIbvJWm944",
       "KNIGHT LORE (1984) Walkthrough, ZX Spectrum"
     ],
-    "image": "assets/cases/sheet-05.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 4,
-    "grid": 4,
-    "alt": "An isometric miniature castle chamber with stairs, wooden crates and a diamond-shaped window",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/3-knight-lore-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A ZX Spectrum+ home computer, from the platform family on which Knight Lore first appeared",
+    "credit": "Bill Bertram",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:ZX_Spectrum%2B.jpg",
+    "imageFileTitle": "File:ZX Spectrum+.jpg"
   },
   "3|Chuckie Egg": {
     "game": [
@@ -1846,16 +1829,15 @@
       "bAHGi5aWn9k",
       "ZX Spectrum Jetpac - Game Deconstruction"
     ],
-    "image": "assets/cases/sheet-05.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 7,
-    "grid": 4,
-    "alt": "An experimental generic rocket on a launch pad, miniature model with small scattered fuel canisters",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/3-jetpac-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A ZX Spectrum with Interface 2 and Interface 1, illustrating the expansion hardware of the platform on which Jetpac appeared",
+    "credit": "ccwoodcock",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:ZX_Interface_2_connected_to_ZX_Interface_1.jpg",
+    "imageFileTitle": "File:ZX Interface 2 connected to ZX Interface 1.jpg"
   },
   "3|BBC Micro": {
     "game": [
@@ -1916,16 +1898,15 @@
       "Ry-UuRfUlUs",
       "SKOOL DAZE SERIES - THE HISTORY & GAMES"
     ],
-    "image": "assets/cases/sheet-01.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 9,
-    "grid": 4,
-    "alt": "An old school corridor with lockers and desks",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/3-skool-daze-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A ZX Spectrum computer motherboard, the hardware behind early Spectrum games including Skool Daze",
+    "credit": "Bill Bertram",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:ZXspectrum_mb.jpg",
+    "imageFileTitle": "File:ZXspectrum mb.jpg"
   },
   "3|Atic Atac": {
     "game": [
@@ -2040,16 +2021,15 @@
       "x5HPXE1l104",
       "Exile - Top 85 Games for the BBC Micro (4)"
     ],
-    "image": "assets/cases/sheet-05.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 13,
-    "grid": 4,
-    "alt": "A mysterious underground cavern lit by shafts of blue light, original generic cave system",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/3-exile-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "Rear connections of a BBC Micro, the original platform for Exile",
+    "credit": "StuartBrady",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:BBC_Micro_rear.jpeg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:BBC_Micro_rear.jpeg",
+    "imageFileTitle": "File:BBC Micro rear.jpeg"
   },
   "3|Magic Knight": {
     "game": [
@@ -2135,16 +2115,15 @@
       "6ScsJ7h5qGY",
       "The Last Ninja Full Interview"
     ],
-    "image": "assets/cases/sheet-05.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 15,
-    "grid": 4,
-    "alt": "A serene Japanese garden seen obliquely from above, stones, bridge and autumn foliage",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/3-the-last-ninja-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "The Commodore 64 joystick and power connections, illustrating the home-computer platform on which The Last Ninja debuted",
+    "credit": "MOS6502",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Commodore_64_-_Joystickports,_EinAus-Schalter,_Poweranschluss.jpg",
+    "imageFileTitle": "File:Commodore 64 - Joystickports, EinAus-Schalter, Poweranschluss.jpg"
   },
   "3|Paradroid": {
     "game": [
@@ -2271,16 +2250,15 @@
     ],
     "fact": "Critical reputation supported; precise design and two-player claims need more detailed source review.",
     "doubt": true,
-    "image": "assets/cases/sheet-01.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 3,
-    "grid": 4,
-    "alt": "A futuristic metal ball-sport arena",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/2-speedball-2-brutal-deluxe-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A later Commodore Amiga setup, illustrating the computer family that hosted Speedball 2",
+    "credit": "Boffy b",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Amiga_1200_with_mouse,_drives.jpg",
+    "imageFileTitle": "File:Amiga 1200 with mouse, drives.jpg"
   },
   "2|Wings": {
     "game": [
@@ -2326,28 +2304,26 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "5|Ecco the Dolphin": {
-    "image": "assets/cases/sheet-01.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 15,
-    "grid": 4,
-    "alt": "A dolphin leaping through a sunlit ocean wave",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/5-ecco-the-dolphin-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A European Sega Mega Drive with controller, the home console on which Ecco the Dolphin debuted",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-EU-Mk1-wController-FL.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-EU-Mk1-wController-FL.jpg",
+    "imageFileTitle": "File:Sega-Mega-Drive-EU-Mk1-wController-FL.jpg"
   },
   "9|Flappy Bird": {
-    "image": "assets/cases/sheet-02.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 0,
-    "grid": 4,
-    "alt": "An early smartphone with a dark screen and a bird outside the window",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/9-flappy-bird-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "A later Flappy Bird arcade adaptation rather than the original mobile game",
+    "credit": "daveynin from United States",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Flappy_Bird_arcade_game_(32956457128).jpg",
+    "imageFileTitle": "File:Flappy Bird arcade game (32956457128).jpg"
   },
   "7|Gran Turismo": {
     "image": "assets/cases/sheet-02.webp",
@@ -2374,16 +2350,15 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "7|Heavy Rain": {
-    "image": "assets/cases/sheet-02.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 3,
-    "grid": 4,
-    "alt": "A rain-streaked detective office with a case pinboard",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/7-heavy-rain-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A Sony PlayStation 3 console with controller, the platform for the original Heavy Rain",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-3-CECHA01-wController-L.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-3-CECHA01-wController-L.jpg",
+    "imageFileTitle": "File:Sony-PlayStation-3-CECHA01-wController-L.jpg"
   },
   "8|Geometry Wars": {
     "image": "assets/cases/sheet-02.webp",
@@ -2455,16 +2430,15 @@
       "Video Game Years: Defender of the Crown"
     ],
     "fact": "Source supports Cinemaware and Amiga release; the broader graphics comparison is editorial.",
-    "image": "assets/cases/sheet-03.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 0,
-    "grid": 4,
-    "alt": "A medieval castle and tournament banners in a richly illuminated landscape, viewed like a historical picture book",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/2-defender-of-the-crown-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "An Amiga 1000, the platform for the original release of Defender of the Crown",
+    "credit": "Jørgen A. Thoresen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Amiga_1000_computer.jpg",
+    "imageFileTitle": "File:Amiga 1000 computer.jpg"
   },
   "2|Sensible World of Soccer": {
     "game": [
@@ -2614,16 +2588,15 @@
     ],
     "fact": "Atari ST title identified; MIDI networking and early deathmatch claim require a closer source check.",
     "doubt": true,
-    "image": "assets/cases/sheet-03.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 8,
-    "grid": 4,
-    "alt": "A network of early home computers joined by tangled MIDI cables across a table",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/2-midi-maze-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "An Atari 1040ST computer, from the platform family on which MIDI Maze was originally released",
+    "credit": "Stahlkocher",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Atari_ST_1040.jpg",
+    "imageFileTitle": "File:Atari ST 1040.jpg"
   },
   "2|M.U.L.E.": {
     "game": [
@@ -2713,16 +2686,15 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "4|Splatoon": {
-    "image": "assets/cases/sheet-06.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 8,
-    "grid": 4,
-    "alt": "Vivid turquoise and magenta paint splashes on a concrete sports arena floor, no weapons or game characters",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/4-splatoon-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "Splatoon producer Hisashi Nogami at GDC in 2018",
+    "credit": "Official GDC",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Hisashi_Nogami_2018.png",
+    "imageFileTitle": "File:Hisashi Nogami 2018.png"
   },
   "4|Super Mario Bros. 3": {
     "image": "assets/cases/sheet-06.webp",
@@ -2737,28 +2709,26 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "4|Super Smash Bros.": {
-    "image": "assets/cases/sheet-06.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 10,
-    "grid": 4,
-    "alt": "A tabletop sculpture of suspended geometric platforms, with generic colourful action tokens tumbling over an edge",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/4-super-smash-bros-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "Masahiro Sakurai, creator of Super Smash Bros., photographed in 2021",
+    "credit": "Katsuhiro Harada",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Masahiro_Sakurai_2021.jpg",
+    "imageFileTitle": "File:Masahiro Sakurai 2021.jpg"
   },
   "4|Nintendogs": {
-    "image": "assets/cases/sheet-06.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 11,
-    "grid": 4,
-    "alt": "A real playful puppy beside a portable handheld device lying on a rug",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/4-nintendogs-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A Nintendo DS Lite, showing the dual screens and touch interface used by Nintendogs",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Lite-Black-Open.png",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Lite-Black-Open.png",
+    "imageFileTitle": "File:Nintendo-DS-Lite-Black-Open.png"
   },
   "4|Star Fox": {
     "image": "assets/cases/sheet-06.webp",
@@ -2821,16 +2791,15 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "4|Mario Party": {
-    "image": "assets/cases/sheet-07.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 1,
-    "grid": 4,
-    "alt": "A bright tabletop party board game with colourful counters, dice and friends' hands",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/4-mario-party-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A Nintendo GameCube microphone, an accessory used by later Mario Party games",
+    "credit": "Martin Iturbide",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Nintendo_GameCube_Microphone.JPG",
+    "imageFileTitle": "File:Nintendo GameCube Microphone.JPG"
   },
   "4|Metroid Prime": {
     "image": "assets/cases/sheet-07.webp",
@@ -2893,16 +2862,15 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "5|Streets of Rage": {
-    "image": "assets/cases/sheet-07.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 8,
-    "grid": 4,
-    "alt": "A neon-lit 1990s city street outside a club, reflections on wet pavement",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/5-streets-of-rage-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A Sega Genesis model 1 console, the North American counterpart to the Mega Drive on which Streets of Rage appeared",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sega-Genesis-Mod1-Set.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Sega-Genesis-Mod1-Set.jpg",
+    "imageFileTitle": "File:Sega-Genesis-Mod1-Set.jpg"
   },
   "5|Rez": {
     "image": "assets/cases/sheet-07.webp",
@@ -2917,40 +2885,37 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "5|Seaman": {
-    "image": "assets/cases/sheet-07.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 10,
-    "grid": 4,
-    "alt": "A small aquarium with a curious generic fish and desktop microphone beside the tank",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/5-seaman-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A Sega Dreamcast controller and Visual Memory Unit, part of the platform on which Seaman appeared",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sega-Dreamcast-Cont-n-VMU.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Sega-Dreamcast-Cont-n-VMU.jpg",
+    "imageFileTitle": "File:Sega-Dreamcast-Cont-n-VMU.jpg"
   },
   "5|Crazy Taxi": {
-    "image": "assets/cases/sheet-07.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 11,
-    "grid": 4,
-    "alt": "A vivid yellow taxi speeding down a generic steep coastal city street, realistic editorial scene",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/5-crazy-taxi-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "A Crazy Taxi arcade installation at MAGFest 2023",
+    "credit": "St. Jimmy Jammy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Crazy_Taxi_MAGFest_2023.jpg",
+    "imageFileTitle": "File:Crazy Taxi MAGFest 2023.jpg"
   },
   "5|Panzer Dragoon Saga": {
-    "image": "assets/cases/sheet-07.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 12,
-    "grid": 4,
-    "alt": "An original abstract silhouette of a winged reptile over a vast alien landscape, no character replica",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/5-panzer-dragoon-saga-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A Japanese Sega Saturn with controller, the platform for Panzer Dragoon Saga",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sega-Saturn-JP-Mk1-Console-Set.png",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Sega-Saturn-JP-Mk1-Console-Set.png",
+    "imageFileTitle": "File:Sega-Saturn-JP-Mk1-Console-Set.png"
   },
   "5|Virtua Racing": {
     "image": "assets/cases/sheet-07.webp",
@@ -2977,16 +2942,15 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "5|Alex Kidd in Miracle World": {
-    "image": "assets/cases/sheet-07.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 15,
-    "grid": 4,
-    "alt": "A triangular rice ball and a vintage unbranded console controller against colourful picnic cloth",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/5-alex-kidd-in-miracle-world-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "A Sega Master System console with its controller, the original platform for Alex Kidd in Miracle World",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sega-Master-System-Set.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Sega-Master-System-Set.jpg",
+    "imageFileTitle": "File:Sega-Master-System-Set.jpg"
   },
   "6|The Sims": {
     "image": "assets/cases/sheet-08.webp",
@@ -3001,28 +2965,26 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "6|World of Warcraft": {
-    "image": "assets/cases/sheet-08.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 1,
-    "grid": 4,
-    "alt": "A vast original fantasy city marketplace at twilight, general medieval architecture, no game assets",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/6-world-of-warcraft-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "The World of Warcraft Arena European Regional Championship in 2015",
+    "credit": "xReDeYe",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:WoW_Arena_European_Regional_Championship_2015.jpg",
+    "imageFileTitle": "File:WoW Arena European Regional Championship 2015.jpg"
   },
   "6|StarCraft in South Korea": {
-    "image": "assets/cases/sheet-08.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 2,
-    "grid": 4,
-    "alt": "A Korean esports arena with rows of audience seats and generic silhouettes at computer stations",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/6-starcraft-in-south-korea-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "A televised StarCraft esports competition",
+    "credit": "Kai Hendry from London, UK",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Televised_Star_Craft.jpg",
+    "imageFileTitle": "File:Televised Star Craft.jpg"
   },
   "6|SimCity": {
     "image": "assets/cases/sheet-08.webp",
@@ -3145,16 +3107,15 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "6|EVE Online": {
-    "image": "assets/cases/sheet-08.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 13,
-    "grid": 4,
-    "alt": "An original fleet of small generic spacecraft against a distant nebula and trading station",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/6-eve-online-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "The EVE Online booth and representative at Gen Con Indy 2007",
+    "credit": "Piotrus",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gen_Con_Indy_2007_-_EVE_Online_booth_and_representative.JPG",
+    "imageFileTitle": "File:Gen Con Indy 2007 - EVE Online booth and representative.JPG"
   },
   "6|Leisure Suit Larry in the Land of the Lounge Lizards": {
     "image": "assets/cases/sheet-08.webp",
@@ -3289,16 +3250,15 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "9|Genshin Impact": {
-    "image": "assets/cases/sheet-10.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 9,
-    "grid": 4,
-    "alt": "A sweeping original open mountain landscape with lush greenery and distant fantasy architecture, no character or game location replica",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/9-genshin-impact-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "The Genshin Impact booth at Taipei Game Show in 2021",
+    "credit": "Solomon203",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Genshin_Impact_booth,_Taipei_Game_Show_20210130a.jpg",
+    "imageFileTitle": "File:Genshin Impact booth, Taipei Game Show 20210130a.jpg"
   },
   "9|Temple Run": {
     "image": "assets/cases/sheet-10.webp",
@@ -3337,16 +3297,15 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "9|2048": {
-    "image": "assets/cases/sheet-10.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 13,
-    "grid": 4,
-    "alt": "A physical arrangement of original blank square wooden number-puzzle tiles on a minimalist desk",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/9-2048-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Licensed software screenshot",
+    "alt": "A terminal implementation of 2048 using the curses library, not the original mobile interface",
+    "credit": "Daniel Mietchen",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:2048_played_on_a_terminal_using_the_curses_library.png",
+    "imageFileTitle": "File:2048 played on a terminal using the curses library.png"
   },
   "2|Adventure's hidden room": {
     "game": [
@@ -4684,16 +4643,15 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "7|Final Fantasy X": {
-    "image": "assets/cases/sheet-09.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 7,
-    "grid": 4,
-    "alt": "A tropical coastal temple at sunset with turquoise sea and unbranded amphora",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/7-final-fantasy-x-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "Three Sony PlayStation 2 console models, from the platform on which Final Fantasy X debuted",
+    "credit": "Perchybits",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Sony_PlayStation_2.png",
+    "imageFileTitle": "File:Sony PlayStation 2.png"
   },
   "7|Vib-Ribbon": {
     "image": "assets/cases/sheet-09.webp",
@@ -4756,27 +4714,25 @@
     "imageSource": "Created for Gaming Turning Points, not historical evidence"
   },
   "8|Forza Motorsport": {
-    "image": "assets/cases/sheet-09.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 13,
-    "grid": 4,
-    "alt": "A sports car in a design garage with paint swatches and a racing wheel",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/8-forza-motorsport-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Context photograph",
+    "alt": "The Xbox 360 wireless racing wheel, an accessory used in the Forza Motorsport series",
+    "credit": "Blackwatch21",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Xbox360wirelesswheel.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Xbox360wirelesswheel.jpg",
+    "imageFileTitle": "File:Xbox360wirelesswheel.jpg"
   },
   "8|Gears of War": {
-    "image": "assets/cases/sheet-11.webp",
-    "imageKind": "illustration",
-    "imageType": "AI-assisted editorial illustration",
-    "tile": 2,
-    "grid": 2,
-    "alt": "An original industrial ruin with rusty steel gearing and dramatic lighting",
-    "credit": "AI-assisted editorial illustration created for Gaming Turning Points",
-    "license": "Original AI-assisted editorial illustration",
-    "licenseUrl": "",
-    "imageSource": "Created for Gaming Turning Points, not historical evidence"
+    "image": "assets/cases/8-gears-of-war-archive.webp",
+    "imageKind": "licensed",
+    "imageType": "Photograph",
+    "alt": "Game designer Cliff Bleszinski at the 2016 Game Developers Conference",
+    "credit": "Official GDC",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Cliffy_B_and_Boss_Key_at_GDC_2016_(25846174186)_(cropped).jpg",
+    "imageFileTitle": "File:Cliffy B and Boss Key at GDC 2016 (25846174186) (cropped).jpg"
   }
 }
