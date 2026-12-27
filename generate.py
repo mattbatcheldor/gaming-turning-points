@@ -4,6 +4,20 @@ D=json.load(open(ROOT/'Cases.json'))
 R=json.load(open(ROOT/'research.json'))
 E=D['E']; C=D['C']; THEMES=['Breakthrough','Money','Edge','Rivalry','Hidden gem','Fame','Failure']
 T_DESC={'Breakthrough':'A new possibility for players or creators.','Money':'A change in how games make or cost money.','Edge':'The design or technical advantage that mattered.','Rivalry':'Competition between games, platforms or people.','Hidden gem':'An overlooked idea worth revisiting.','Fame':'Recognition, reputation and cultural resonance.','Failure':'The lessons of a missed opportunity.'}
+
+CURATOR_QUOTES=[
+  "I love discovering how simple ideas laid the foundations for the games we play today.",
+  "There's something special about arcade gaming. A simple idea, a few minutes of play and the desire to have just one more go.",
+  "What fascinates me about this era is how quickly the possibilities of home gaming expanded.",
+  "I used to buy gaming magazines and type the code into my BBC Micro. Playing games was only half the fun.",
+  "I loved my Game Boy. Nintendo showed how much enjoyment you could get from something so simple.",
+  "What I admire about Sega is its willingness to do things differently.",
+  "PC gaming fascinates me because it has always left so much room for experimentation.",
+  "From Metal Gear Solid to Bishi Bashi Special, I love how different gaming experiences could exist on the same console.",
+  "For me, one of the most interesting changes was how gaming became a shared online experience.",
+  "I'm fascinated by how gaming became part of everyday life, reaching people who might never have bought a console."
+]
+INDEX_QUOTE="I grew up with video games and have been fascinated by their evolution ever since."
 def esc(a): return html.escape(str(a),quote=True)
 def slug(a): return re.sub(r'[^a-z0-9]+','-',a.lower()).strip('-')
 def href(ed): return './' if ed==0 else f'edition-{ed+1:02d}/'
@@ -58,6 +72,8 @@ def timeline(cases):
  height=max(6.5, max(years.values())*1.15+2.7)
  return f'<div class="timeline" style="height:{height:.2f}rem" role="group" aria-label="Cases by year, {lo} to {hi}">{"".join(dots)}<div class="axis" aria-hidden="true">'+''.join(f'<span class="tick" style="--x:{(y-lo)/span*100:.3f}%">{y}</span>' for y in ticks)+'</div></div><p class="timeline-key">Select a point to open its case. Each point represents one case.</p>'
 def render(edition):
+ curator_quote=INDEX_QUOTE if edition is None else CURATOR_QUOTES[edition]
+ curator_heading='Why I started this archive' if edition is None else 'A curator’s perspective'
  prefix='./' if edition==0 else '../'
  if edition is None: title='Index'; cases=sorted(C,key=lambda c:(c['ed'],c['year'],c['title']))
  else: title=E[edition];cases=sorted([c for c in C if c['ed']==edition],key=lambda c:(c.get('ch','')!='The early Atari years',c['year'],c['title']))
@@ -95,7 +111,7 @@ def render(edition):
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Gaming Turning Points, a curated archive of 305 historical gaming cases across ten editions."><meta name="theme-color" content="#171914"><title>Gaming Turning Points | {esc(navlabel)}</title><link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{prefix}assets/brand-base.css"><link rel="stylesheet" href="{prefix}assets/edition-navigation.css"><link rel="stylesheet" href="{prefix}assets/gaming.css"></head><body id="top">
 <a class="skip" href="#archive">Skip to the archive</a><details class="tp-family"><summary>Turning Points archives</summary><ul><li><a href="https://mattbatcheldor.github.io/brand-turning-points/"><strong>Brand</strong></a></li><li><a href="https://mattbatcheldor.github.io/partnership-turning-points/"><strong>Partnership</strong></a></li><li><a href="https://mattbatcheldor.github.io/creator-turning-points/"><strong>Creator</strong></a></li><li><a href="https://mattbatcheldor.github.io/ai-turning-points/"><strong>AI</strong></a></li><li><a href="https://mattbatcheldor.github.io/music-video-turning-points-site/"><strong>Music Video</strong></a></li><li><strong>Gaming</strong> (current)</li></ul></details>
 <header class="top"><div class="wrap"><a class="wordmark small" href="{prefix}"><span class="signal" aria-hidden="true"></span> Gaming Turning Points</a><nav class="small" aria-label="Main navigation"><a href="#finding">Finding</a><a href="#screening">Watch</a><a href="#archive">Archive</a><a href="#method">Evidence</a></nav></div></header>{nav}
-<main><div class="wrap"><section class="mast" aria-labelledby="mast-title"><div><p class="issue small">The gaming archive / {esc(navlabel)}</p><h1 id="mast-title">{title_main}</h1></div><div class="mast-intro"><h2 class="small">Why I started this archive</h2><figure class="founder-quote"><img src="{prefix}assets/matthew-batcheldor.webp" width="256" height="256" alt="Matthew Batcheldor"><blockquote><p>“I grew up with video games and have been fascinated by their evolution ever since.”</p></blockquote><figcaption class="founder-byline">Matthew Batcheldor <span>Curator</span></figcaption></figure><p class="founder-context">The moments that changed how we play, platform by platform: what happened, who the rival was, and what it teaches.</p><p class="small">{len(cases)} cases / {lo} to {hi}</p></div></section>
+<main><div class="wrap"><section class="mast" aria-labelledby="mast-title"><div><p class="issue small">The gaming archive / {esc(navlabel)}</p><h1 id="mast-title">{title_main}</h1></div><div class="mast-intro"><h2 class="small">{esc(curator_heading)}</h2><figure class="founder-quote"><img src="{prefix}assets/matthew-batcheldor.webp" width="256" height="256" alt="Matthew Batcheldor"><blockquote><p>“{esc(curator_quote)}”</p></blockquote><figcaption class="founder-byline">Matthew Batcheldor <span>Curator</span></figcaption></figure><p class="founder-context">The moments that changed how we play, platform by platform: what happened, who the rival was, and what it teaches.</p><p class="small">{len(cases)} cases / {lo} to {hi}</p></div></section>
 <section class="feature"><figure class="feature-art">{photo}{cap}</figure><div class="feature-copy"><p class="small">Opening story / {esc(feature['title'])} / {feature['year']}</p><h2>{esc(ftitle)}</h2><p>{esc(passage)}</p><div class="feature-links"><a class="button" href="{feature_link}">Read the case ↓</a>{'<a href="https://www.youtube.com/watch?v=NHXK2mKtu20" target="_blank" rel="noopener">Watch WIRED’s excavation report</a>' if feature==et else ''}</div></div></section><div class="edition-meta small"><span>{esc(title)} / {len(cases)} cases</span><span>Research in progress</span></div>
 <section class="finding" id="finding"><p class="small">01 / The finding</p><h2>{esc(leading)} leads this {'archive' if edition is None else 'edition'}.</h2><div class="finding-grid"><div class="finding-copy"><p>{counts[leading]} of the {len(cases)} cases are classified as {esc(leading.lower())}. The seven themes show what this collection emphasises, not a measure of commercial success or historical importance.</p><p class="note">Counts come from the supplied case classifications. They are descriptive and not evidence ratings.</p></div><ol class="ladder">{bars}</ol></div></section>
 <section class="patterns" id="patterns"><div class="section-head"><div><p class="small">02 / The patterns</p><h2>Seven ways gaming changed</h2></div><p>Choose a theme to filter the archive.</p></div><div class="mech-grid">{patterns}</div></section>
