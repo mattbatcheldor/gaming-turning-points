@@ -19,3 +19,10 @@
 
 /* Preserve full archival portraits and scans without stretching or cropping cabinet signage. */
 .case-thumbnail img.archive-contained,.film-frame img.archive-contained,.feature-art img.archive-contained{object-fit:contain;object-position:center;background:#e8e4d9}
+
+/* Game-first previews, preserving the full period frame and original proportions. */
+.case-thumbnail,.film-frame{aspect-ratio:16/9}
+.case-thumbnail img.game-preview,.film-frame img.game-preview{object-fit:contain;object-position:center;background:#10110f}
+.case>summary{grid-template-columns:2.4rem clamp(8rem,17vw,14rem) minmax(0,1.45fr) minmax(0,.65fr) 1.9rem}
+@media(max-width:850px){.case>summary{grid-template-columns:1.5rem clamp(6rem,17vw,9rem) minmax(0,1.4fr) minmax(0,.65fr) 1.85rem}}
+@media(max-width:560px){.case>summary{grid-template-columns:1.4rem minmax(0,1fr) 1.85rem}}

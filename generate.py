@@ -3,6 +3,7 @@ ROOT=pathlib.Path(__file__).parent
 D=json.load(open(ROOT/'Cases.json'))
 R=json.load(open(ROOT/'research.json'))
 HERO_IMAGES=json.load(open(ROOT/'hero-images.json'))
+THUMBNAILS=json.load(open(ROOT/'thumbnail-sources.json'))
 E=D['E']; C=D['C']; THEMES=['Breakthrough','Money','Edge','Rivalry','Hidden gem','Fame','Failure']
 T_DESC={'Breakthrough':'A new possibility for players or creators.','Money':'A change in how games make or cost money.','Edge':'The design or technical advantage that mattered.','Rivalry':'Competition between games, platforms or people.','Hidden gem':'An overlooked idea worth revisiting.','Fame':'Recognition, reputation and cultural resonance.','Failure':'The lessons of a missed opportunity.'}
 
@@ -37,6 +38,12 @@ def source_links(c):
 def case_url(c,prefix,edition):return '#'+c['id'] if edition is None or c['ed']==edition else prefix+href(c['ed'])+'#'+c['id']
 def media(c,prefix,small=False):
  r=getr(c)
+ t=THUMBNAILS.get(key(c)) if small else None
+ if t and t['kind']=='video-preview':
+  fb=t.get('fallback',r)
+  return f'<img class="game-preview" src="{esc(t["poster"])}" alt="{esc(t["alt"])}" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fallback="{prefix}{esc(fb["image"])}" data-fallback-alt="{esc(fb["alt"])}" onerror="this.onerror=null;this.src=this.dataset.fallback;this.alt=this.dataset.fallbackAlt;this.className=&quot;archive-contained&quot;">'
+ if t and t['kind']=='licensed-photo':
+  return f'<img class="archive-contained" src="{prefix}{esc(t["image"])}" alt="{esc(t["alt"])}" loading="lazy" decoding="async">'
  if r.get('image'):
   m=r['image']; alt=r['alt']
   fit=' class="archive-contained"' if r.get("imageFit")=="contain" else ''
@@ -45,6 +52,9 @@ def media(c,prefix,small=False):
 def links(c,r):
  a=[]
  if r.get('game'):a.append(f'<a href="{esc(video(r["game"]))}" rel="noopener" target="_blank">Gameplay: {esc(r["game"][1])}</a>')
+ t=THUMBNAILS.get(key(c))
+ if t and t['kind']=='video-preview' and (not r.get('game') or t['videoId']!=r['game'][0]):
+  a.append(f'<a href="{esc(t["source"])}" rel="noopener" target="_blank">Game or brand footage: {esc(t["title"])}</a>')
  if r.get('doc'):a.append(f'<a href="{esc(video(r["doc"]))}" rel="noopener" target="_blank">Story: {esc(r["doc"][1])}</a>')
  if r.get('docUrl'):a.append(f'<a href="{esc(r["docUrl"])}" rel="noopener" target="_blank">Story: {esc(r["docCredit"])}</a>')
  if r.get('play'):a.append(f'<a href="{esc(r["play"])}" rel="noopener" target="_blank">Play in browser</a>')
@@ -53,13 +63,21 @@ def links(c,r):
 def credit(r,cls='image-credit'):
  if not r.get('image'):return ''
  return f'<p class="{cls}">{esc(r.get("imageType","Photograph"))}: {esc(r.get("alt",""))}. <a href="{esc(r["imageSource"])}">{esc(r["credit"])} / {esc(r.get("imageProvider","Wikimedia Commons"))}</a> · <a href="{esc(r["licenseUrl"])}">{esc(r["license"])}</a>. {"Scaled to fit; full photograph displayed." if r.get("imageFit")=="contain" else "Resized and cropped in display."}</p>'
+def thumbnail_credit(c,cls='image-credit'):
+ r=getr(c); t=THUMBNAILS.get(key(c))
+ if not t:return credit(r,cls)
+ if t['kind']=='licensed-photo':
+  return f'<p class="{cls}">Photograph: {esc(t["alt"])}. <a href="{esc(t["source"])}">{esc(t["credit"])} / Wikimedia Commons</a> · <a href="{esc(t["licenseUrl"])}">{esc(t["rights"])}</a>.</p>'
+ fb=t.get('fallback')
+ fallback=(f'<a href="{esc(fb["source"])}">{esc(fb["credit"])} / Wikimedia Commons</a> · <a href="{esc(fb["licenseUrl"])}">{esc(fb["rights"])}</a>' if fb else f'<a href="{esc(r["imageSource"])}">{esc(r["credit"])} / {esc(r.get("imageProvider","Wikimedia Commons"))}</a> · <a href="{esc(r["licenseUrl"])}">{esc(r["license"])}</a>')
+ return f'<p class="{cls}">Video preview: <a href="{esc(t["source"])}" target="_blank" rel="noopener">{esc(t["title"])}</a> · {esc(t["credit"])} / YouTube. Provider-hosted preview; rights remain with their holders. If unavailable, archival photograph: {fallback}.</p>'
 def card(c,prefix,edition):
  r=getr(c); watch=links(c,r); wh='<h3>Watch and play</h3>' if watch else ''
  rows=''.join(f'<h3>{esc(k)}</h3><p>{esc(v)}</p>' for k,v in c['rows'])
  mem=f'<aside class="memory"><h3>Curator memory</h3><p>{esc(c["memory"])}</p></aside>' if c.get('memory') else ''
  ss=''.join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a></li>' for u,t in source_links(c))
  pick=' · Curator pick' if c['pick'] else ''
- return f'''<details class="case" id="{c['id']}" data-theme="{esc(c['theme'])}" data-edition="{c['ed']}" data-pick="{int(c['pick'])}" data-year="{c['year']}"><summary><span class="case-number small">{c['number']:03d}</span><span class="case-thumbnail">{media(c,prefix)}</span><span class="case-heading"><span class="case-brand small">{esc(E[c['ed']])}{pick}</span><span class="case-title">{esc(c['title'])}</span><span class="case-hook">{esc(c['hook'])}</span></span><span class="metric-cell"><span class="row-metric">{c['year']}</span><span class="row-label small">{esc(c['theme'])}</span></span><span class="toggle" aria-hidden="true"></span></summary><div class="case-inner"><div>{rows}{mem}<aside class="memory take"><h3>The lesson</h3><p>{esc(c['lesson'])}</p></aside></div><div class="proof"><h3>Sources</h3><ul class="sources">{ss}</ul><div class="creative-record">{wh}{watch}{credit(r)}</div></div></div></details>'''
+ return f'''<details class="case" id="{c['id']}" data-theme="{esc(c['theme'])}" data-edition="{c['ed']}" data-pick="{int(c['pick'])}" data-year="{c['year']}"><summary><span class="case-number small">{c['number']:03d}</span><span class="case-thumbnail">{media(c,prefix,small=True)}</span><span class="case-heading"><span class="case-brand small">{esc(E[c['ed']])}{pick}</span><span class="case-title">{esc(c['title'])}</span><span class="case-hook">{esc(c['hook'])}</span></span><span class="metric-cell"><span class="row-metric">{c['year']}</span><span class="row-label small">{esc(c['theme'])}</span></span><span class="toggle" aria-hidden="true"></span></summary><div class="case-inner"><div>{rows}{mem}<aside class="memory take"><h3>The lesson</h3><p>{esc(c['lesson'])}</p></aside></div><div class="proof"><h3>Sources</h3><ul class="sources">{ss}</ul><div class="creative-record">{wh}{watch}{thumbnail_credit(c)}</div></div></div></details>'''
 def timeline(cases):
  lo=min(c['year'] for c in cases);hi=max(c['year'] for c in cases);span=max(1,hi-lo)
  years=collections.Counter();dots=[]
@@ -94,8 +112,8 @@ def render(edition):
  opening_video=('<a href="https://www.youtube.com/watch?v=QmrQkQsM9FU" target="_blank" rel="noopener">Watch original E.T. gameplay</a>' if edition==0 else '<a href="https://www.youtube.com/watch?v=NHXK2mKtu20" target="_blank" rel="noopener">Watch WIRED’s excavation report</a>') if feature==et else ''
  bars=''.join(f'<li><span class="ladder-name">{esc(t)}</span><span class="ladder-count"><b>{counts[t]}</b><span class="ladder-bar" style="--n:{max(0,counts[t]/max(counts.values())*10):.3f}"></span></span><span class="ladder-cases">{esc(T_DESC[t])}</span></li>' for t in THEMES if counts[t])
  patterns=''.join(f'<div class="mech"><h3><button class="mech-pick" type="button" data-value="{esc(t)}">{esc(t)}</button></h3><p>{esc(T_DESC[t])}</p><p><strong>{counts[t]}</strong> {"case" if counts[t]==1 else "cases"}</p><ul>'+''.join(f'<li><a href="#{c["id"]}">{esc(c["title"])} <span>{c["year"]}</span></a></li>' for c in [c for c in cases if c['theme']==t][:3])+'</ul></div>' for t in THEMES if counts[t])
- featured=[c for c in cases if getr(c).get('game') or getr(c).get('doc') or getr(c).get('docUrl')]; featured=sorted(featured,key=lambda c:(not c['pick'],c['year']))[:4]
- screens=''.join(f'<article class="screening"><span class="film-frame">{media(c,prefix)}</span><div class="film-body"><div class="film-heading"><p class="small">{esc(E[c["ed"]])} / {c["year"]}</p><h3>{esc(c["title"])}</h3></div>{links(c,getr(c))}{credit(getr(c),"screen-credit")}<a href="#{c["id"]}">Read the case</a></div></article>' for c in featured)
+ featured=[c for c in cases if getr(c).get('game') or getr(c).get('doc') or getr(c).get('docUrl') or THUMBNAILS.get(key(c),{}).get('kind')=='video-preview']; featured=sorted(featured,key=lambda c:(not c['pick'],c['year']))[:4]
+ screens=''.join(f'<article class="screening"><span class="film-frame">{media(c,prefix,small=True)}</span><div class="film-body"><div class="film-heading"><p class="small">{esc(E[c["ed"]])} / {c["year"]}</p><h3>{esc(c["title"])}</h3></div>{links(c,getr(c))}{thumbnail_credit(c,"screen-credit")}<a href="#{c["id"]}">Read the case</a></div></article>' for c in featured)
  if not screens:screens='<p class="empty">The screening room is awaiting video verification for this edition.</p>'
  filters=''.join(f'<button class="filter" type="button" data-group="theme" data-value="{esc(t)}" aria-pressed="{str(t=="All").lower()}">{esc(t)}</button>' for t in ['All']+[t for t in THEMES if counts[t]])
  ef=''.join(f'<button class="filter" type="button" data-group="edition" data-value="{i}" aria-pressed="false">{esc(e)}</button>' for i,e in enumerate(E))
@@ -111,7 +129,7 @@ def render(edition):
  games=sum('game' in getr(c) for c in cases);docs=sum(bool(getr(c).get('doc') or getr(c).get('docUrl')) for c in cases);imgs=sum('image' in getr(c) for c in cases);fact=sum('fact' in getr(c) for c in cases)
  title_main='Gaming Turning<br><em>Points.</em>'
  content=f'''<!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Gaming Turning Points, a curated archive of 305 historical gaming cases across ten editions."><meta name="theme-color" content="#171914"><title>Gaming Turning Points | {esc(navlabel)}</title><link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{prefix}assets/brand-base.css"><link rel="stylesheet" href="{prefix}assets/edition-navigation.css"><link rel="stylesheet" href="{prefix}assets/gaming.css?v=20261227-archive"></head><body id="top">
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Gaming Turning Points, a curated archive of 305 historical gaming cases across ten editions."><meta name="theme-color" content="#171914"><title>Gaming Turning Points | {esc(navlabel)}</title><link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{prefix}assets/brand-base.css"><link rel="stylesheet" href="{prefix}assets/edition-navigation.css"><link rel="stylesheet" href="{prefix}assets/gaming.css?v=20261228-game-thumbnails"></head><body id="top">
 <a class="skip" href="#archive">Skip to the archive</a><details class="tp-family"><summary>Turning Points archives</summary><ul><li><a href="https://mattbatcheldor.github.io/brand-turning-points/"><strong>Brand</strong></a></li><li><a href="https://mattbatcheldor.github.io/partnership-turning-points/"><strong>Partnership</strong></a></li><li><a href="https://mattbatcheldor.github.io/creator-turning-points/"><strong>Creator</strong></a></li><li><a href="https://mattbatcheldor.github.io/ai-turning-points/"><strong>AI</strong></a></li><li><a href="https://mattbatcheldor.github.io/music-video-turning-points-site/"><strong>Music Video</strong></a></li><li><strong>Gaming</strong> (current)</li><li><a href="https://mattbatcheldor.github.io/film-turning-points/"><strong>Film</strong></a></li></ul></details>
 <header class="top"><div class="wrap"><a class="wordmark small" href="{prefix}"><span class="signal" aria-hidden="true"></span> Gaming Turning Points</a><nav class="small" aria-label="Main navigation"><a href="#finding">Finding</a><a href="#screening">Watch</a><a href="#archive">Archive</a><a href="#method">Evidence</a></nav></div></header>{nav}
 <main><div class="wrap"><section class="mast" aria-labelledby="mast-title"><div><p class="issue small">The gaming archive / {esc(navlabel)}</p><h1 id="mast-title">{title_main}</h1></div><div class="mast-intro"><h2 class="small">{esc(curator_heading)}</h2><figure class="founder-quote"><img src="{prefix}assets/matthew-batcheldor.webp" width="256" height="256" alt="Matthew Batcheldor"><blockquote><p>“{esc(curator_quote)}”</p></blockquote><figcaption class="founder-byline">Matthew Batcheldor <span>Curator</span></figcaption></figure><p class="founder-context">The moments that changed how we play, platform by platform: what happened, who the rival was, and what it teaches.</p><p class="small">{len(cases)} cases / {lo} to {hi}</p></div></section>
@@ -120,7 +138,7 @@ def render(edition):
 <section class="patterns" id="patterns"><div class="section-head"><div><p class="small">02 / The patterns</p><h2>{WORDS[len(counts)]} ways gaming changed</h2></div><p>Choose a theme to filter the archive.</p></div><div class="mech-grid">{patterns}</div></section>
 <section class="screenings" id="screening"><div class="section-head"><div><p class="small">03 / The screening room</p><h2>Watch the games</h2></div></div><div class="screen-grid">{screens}</div></section>
 <section class="archive" id="archive"><div class="section-head"><div><p class="small">04 / The collection</p><h2>{esc(title)}</h2></div><p>Open any case to see the story, the rival, the lesson and the evidence.</p></div>{timeline(cases)}<div class="filter-bar" id="filters"><div class="filter-row"><span class="small">Theme</span>{filters}</div>{filter2}<div class="filter-row"><span class="small">Selection</span><button class="filter" type="button" data-group="pick" data-value="All" aria-pressed="true">All</button><button class="filter" type="button" data-group="pick" data-value="1" aria-pressed="false">Curator picks</button><label class="search">Search <input id="search" type="search" placeholder="Search cases" autocomplete="off"></label></div></div><p class="result" id="result" aria-live="polite">{len(cases)} cases</p><div class="cases">{''.join(groups)}</div><p class="empty" id="empty" hidden>No matching cases. Try another theme or search.</p></section></div>
-<section class="method" id="method"><div class="wrap"><p class="small">05 / Method and evidence</p><h2>What we know.</h2><div class="method-grid"><div><h3>Archive and interpretation</h3><p>Historical claims are distinct from the curator’s lessons. The themes describe the archive, not ratings.</p></div></div></div></section></main>
+<section class="method" id="method"><div class="wrap"><p class="small">05 / Method and evidence</p><h2>What we know.</h2><div class="method-grid"><div><h3>Archive and interpretation</h3><p>Historical claims are distinct from the curator’s lessons. The themes describe the archive, not ratings.</p><h3>Image and video provenance</h3><p>Case thumbnails favour genuine games, period hardware and branded media. Credited archival photographs are retained; related gameplay and trailer previews are supplied by their video host, not copied into the archive or claimed as openly licensed stills. The linked video and fallback photograph are credited within each case. No AI-generated images are used.</p></div></div></div></section></main>
 <div class="wrap"><section class="next"><div><p class="small">Continue the archive</p><h2>{esc(nexttitle)}</h2></div><div class="next-copy"><p><a class="button" href="{nextlink}">Open {'the index' if nexted is None and edition is not None else 'the next edition'} →</a></p></div></section><footer class="foot small"><span>Gaming Turning Points · Matthew Batcheldor</span><a href="#top">Back to top ↑</a></footer></div><script src="{prefix}assets/gaming.js?v=20261227b"></script></body></html>'''
  out=ROOT/('the-index/index.html' if edition is None else 'index.html' if edition==0 else f'edition-{edition+1:02d}/index.html')
  out.parent.mkdir(exist_ok=True,parents=True);out.write_text(content,encoding='utf-8')
