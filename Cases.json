@@ -9,7 +9,8 @@
   "PC",
   "PlayStation",
   "Xbox",
-  "Mobile"
+  "Mobile",
+  "Modern gaming (2016–2026)"
  ],
  "C": [
   {
@@ -11701,6 +11702,1137 @@
    "memory": "",
    "image": "The vivid tube",
    "ch": "The 16-bit rivalry and after"
+  },
+  {
+   "ed": 10,
+   "ch": "2016–2019 · New formats and reinvention",
+   "title": "Overwatch",
+   "year": 2016,
+   "theme": "Breakthrough",
+   "hook": "A team shooter made distinct heroes the heart of competition.",
+   "rows": [
+    [
+     "The world before",
+     "Competitive shooters typically foregrounded gunplay and individual skill."
+    ],
+    [
+     "The move",
+     "Blizzard assembled a roster of heroes with different abilities and complementary team roles."
+    ],
+    [
+     "The turning point",
+     "Team composition and character identity became central to the game's appeal; Activision Blizzard reported more than 9.7 million open-beta participants."
+    ],
+    [
+     "The rival",
+     "Team Fortress 2 and traditional competitive shooters."
+    ]
+   ],
+   "lesson": "Distinct roles create reasons for different players to contribute to the same team.",
+   "src": "Reviewed sources",
+   "srcurl": "https://investor.activision.com/news-releases/news-release-details/future-now-overwatchr-live-console-and-pc",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=46CNHMWRKOo",
+     "Overwatch - Open Beta May 5 – 9 Gameplay Trailer | PS4"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Overwatch promotional or gameplay preview from PlayStation"
+  },
+  {
+   "ed": 10,
+   "ch": "2016–2019 · New formats and reinvention",
+   "title": "No Man's Sky",
+   "year": 2016,
+   "theme": "Failure",
+   "hook": "An ambitious space game became a long-running case study in rebuilding trust.",
+   "rows": [
+    [
+     "The world before",
+     "Procedural generation promised a galaxy that players could explore almost without limit, encouraging enormous expectations before launch."
+    ],
+    [
+     "The move",
+     "Hello Games released its exploration and survival game in August 2016, then expanded it through continued updates."
+    ],
+    [
+     "The turning point",
+     "The initial reception was troubled; the 2018 NEXT update added multiplayer and other changes. The recovery was a gradual process, not a single relaunch."
+    ],
+    [
+     "The rival",
+     "Elite Dangerous and other space exploration simulations."
+    ]
+   ],
+   "lesson": "Demonstrate the experience players will actually receive, and earn back trust through delivered improvements rather than promises.",
+   "src": "Reviewed sources",
+   "srcurl": "https://www.nomanssky.com/press/",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=AdmVdkoNGSw",
+     "No Man's Sky | Launch trailer | PS4"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine No Man's Sky promotional or gameplay preview from PlayStation Europe"
+  },
+  {
+   "ed": 10,
+   "ch": "2016–2019 · New formats and reinvention",
+   "title": "PUBG: Battlegrounds",
+   "year": 2017,
+   "theme": "Breakthrough",
+   "hook": "The standalone battle royale turned survival into a mass spectator sport.",
+   "rows": [
+    [
+     "The world before",
+     "Battle royale experiments existed in mods and survival games, but the format had not yet reached its later mainstream scale."
+    ],
+    [
+     "The move",
+     "PUBG built its match around scavenging, a narrowing playable area and being the last player or team standing."
+    ],
+    [
+     "The turning point",
+     "Its standalone release helped establish the modern battle royale template subsequently explored by Fortnite and Apex Legends."
+    ],
+    [
+     "The rival",
+     "H1Z1 and, later, Fortnite."
+    ]
+   ],
+   "lesson": "A simple overarching goal can produce endless unscripted stories without authored levels.",
+   "src": "Reviewed sources",
+   "srcurl": "https://store.steampowered.com/app/578080/PUBG_BATTLEGROUNDS/",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=fDLAFIhfFy4",
+     "PLAYERUNKNOWN'S BATTLEGROUNDS - Steam Early Access Launch Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine PUBG: Battlegrounds promotional or gameplay preview from PUBG: BATTLEGROUNDS"
+  },
+  {
+   "ed": 10,
+   "ch": "2016–2019 · New formats and reinvention",
+   "title": "Cuphead",
+   "year": 2017,
+   "theme": "Edge",
+   "hook": "Hand-drawn animation became an indie game's defining advantage.",
+   "rows": [
+    [
+     "The world before",
+     "Indie action games often competed using accessible pixel-art production methods."
+    ],
+    [
+     "The move",
+     "Studio MDHR used meticulous hand-drawn cartoon animation and run-and-gun boss encounters."
+    ],
+    [
+     "The turning point",
+     "Its distinctive visual language made the game recognisable at a glance and proved that a specialised craft could differentiate a small production."
+    ],
+    [
+     "The rival",
+     "Contra and other run-and-gun games."
+    ]
+   ],
+   "lesson": "An unmistakable artistic identity can be as important as mechanical innovation.",
+   "src": "Reviewed sources",
+   "srcurl": "https://store.steampowered.com/app/268910/Cuphead/",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=KAriv93tzI0",
+     "Cuphead Launch Trailer | Xbox One | Windows 10 | Steam | GOG"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Cuphead promotional or gameplay preview from Studio MDHR"
+  },
+  {
+   "ed": 10,
+   "ch": "2016–2019 · New formats and reinvention",
+   "title": "Red Dead Redemption 2",
+   "year": 2018,
+   "theme": "Fame",
+   "hook": "The western open world set a new commercial benchmark for cinematic games.",
+   "rows": [
+    [
+     "The world before",
+     "Rockstar had already established the commercial power of its open-world franchises."
+    ],
+    [
+     "The move",
+     "It invested in a meticulously realised western world with detailed character performances and environmental systems."
+    ],
+    [
+     "The turning point",
+     "Take-Two reported more than US$725 million in worldwide retail sell-through over the first three days, an extraordinary opening for the medium."
+    ],
+    [
+     "The rival",
+     "The Witcher 3 and other large narrative open worlds."
+    ]
+   ],
+   "lesson": "World-building and storytelling can reinforce each other, but such production scale requires exceptional commercial confidence.",
+   "src": "Reviewed sources",
+   "srcurl": "https://ir.take2games.com/static-files/34ba1c04-3c7e-4a31-be6b-c0d69a84c5fb",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=HVRzx17WHVk",
+     "Red Dead Redemption 2 Launch Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Red Dead Redemption 2 promotional or gameplay preview from Rockstar Games"
+  },
+  {
+   "ed": 10,
+   "ch": "2016–2019 · New formats and reinvention",
+   "title": "God of War (2018)",
+   "year": 2018,
+   "theme": "Edge",
+   "hook": "A familiar PlayStation franchise reinvented its emotional and mechanical language.",
+   "rows": [
+    [
+     "The world before",
+     "The original series was associated with spectacular Greek-mythology combat and an angry protagonist."
+    ],
+    [
+     "The move",
+     "Santa Monica Studio moved to Norse mythology, a closer camera and Kratos's relationship with his son Atreus."
+    ],
+    [
+     "The turning point",
+     "The new direction broadened the franchise's narrative identity without discarding its action foundations."
+    ],
+    [
+     "The rival",
+     "The earlier God of War games and contemporary cinematic adventures."
+    ]
+   ],
+   "lesson": "Reinvention is stronger when the new mechanics and emotional stakes serve the same purpose.",
+   "src": "Reviewed sources",
+   "srcurl": "https://blog.playstation.com/archive/2018/12/28/editors-choice-why-god-of-war-is-one-of-the-best-games-of-2018/",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=TV07cZLWIjc",
+     "God of War – Father and Son Trailer | PS4"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine God of War (2018) promotional or gameplay preview from PlayStation"
+  },
+  {
+   "ed": 10,
+   "ch": "2016–2019 · New formats and reinvention",
+   "title": "Apex Legends",
+   "year": 2019,
+   "theme": "Rivalry",
+   "hook": "A surprise free-to-play launch challenged the battle royale leaders.",
+   "rows": [
+    [
+     "The world before",
+     "PUBG and Fortnite had made battle royale one of the most competitive categories in games."
+    ],
+    [
+     "The move",
+     "Respawn launched a free squad-based shooter without a long public pre-release campaign, combining individual character powers with a communication ping system."
+    ],
+    [
+     "The turning point",
+     "EA reported over 50 million players in the first month, demonstrating how a differentiated product and immediate access could cut through an established market."
+    ],
+    [
+     "The rival",
+     "Fortnite and PUBG."
+    ]
+   ],
+   "lesson": "A challenger needs a reason to exist beyond copying the category leader.",
+   "src": "Reviewed sources",
+   "srcurl": "https://www.ea.com/en-ca/amp/news/an-update-on-apex-legends",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=UMJb_mkqynU",
+     "Apex Legends Gameplay Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Apex Legends promotional or gameplay preview from Apex Legends"
+  },
+  {
+   "ed": 10,
+   "ch": "2016–2019 · New formats and reinvention",
+   "title": "Death Stranding",
+   "year": 2019,
+   "theme": "Edge",
+   "hook": "A solitary journey used other players' infrastructure to create indirect cooperation.",
+   "rows": [
+    [
+     "The world before",
+     "Open-world action games often linked multiplayer to fighting or direct interaction."
+    ],
+    [
+     "The move",
+     "Kojima Productions made delivery routes, terrain and infrastructure central to its game, with asynchronous contributions from other players."
+    ],
+    [
+     "The turning point",
+     "Shared structures give tangible value to cooperation between people who may never meet; the unusual premise became a design experiment in connection."
+    ],
+    [
+     "The rival",
+     "Action-oriented open worlds and conventional online multiplayer."
+    ]
+   ],
+   "lesson": "Cooperation need not require players to occupy the same space or compete for victory.",
+   "src": "Reviewed sources",
+   "srcurl": "https://blog.playstation.com/archive/2019/05/29/death-stranding-release-date-confirmed-special-editions-revealed/",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=tCI396HyhbQ",
+     "Death Stranding - Launch Trailer | PS4"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Death Stranding promotional or gameplay preview from PlayStation"
+  },
+  {
+   "ed": 10,
+   "ch": "2020–2022 · New technology and design",
+   "title": "Cyberpunk 2077",
+   "year": 2020,
+   "theme": "Failure",
+   "hook": "A disastrous launch exposed the cost of selling a game before it was ready — and the difficulty of winning trust back.",
+   "rows": [
+    [
+     "The world before",
+     "CD Projekt Red's reputation following The Witcher 3 and a years-long campaign generated exceptional anticipation."
+    ],
+    [
+     "The move",
+     "The studio shipped the ambitious Night City RPG in December 2020, but bugs and serious performance problems, particularly on older consoles, undermined the launch."
+    ],
+    [
+     "The turning point",
+     "Sony removed the game from its digital store and offered refunds, as confirmed by CD Projekt on 18 December 2020. Update 2.0 in 2023 comprehensively revised systems, and the game later won Best Ongoing Game at The Game Awards 2023. Recovery does not erase the original customer harm."
+    ],
+    [
+     "The rival",
+     "Grand Theft Auto V, Fallout and other open-world RPGs; No Man's Sky offers a parallel recovery story."
+    ]
+   ],
+   "lesson": "Marketing cannot substitute for release readiness. Platform-specific quality assurance, honest communication and sustained investment matter more than launch hype.",
+   "src": "Reviewed sources",
+   "srcurl": "https://www.cdprojekt.com/en/investors/regulatory-announcements/current-report-no-66-2020/",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=BO8lX3hDU30",
+     "Cyberpunk 2077 — Official Gameplay Trailer"
+    ]
+   ],
+   "pick": true,
+   "memory": "",
+   "image": "Genuine Cyberpunk 2077 promotional or gameplay preview from Cyberpunk 2077"
+  },
+  {
+   "ed": 10,
+   "ch": "2020–2022 · New technology and design",
+   "title": "Half-Life: Alyx",
+   "year": 2020,
+   "theme": "Breakthrough",
+   "hook": "A major franchise built its next chapter around virtual reality.",
+   "rows": [
+    [
+     "The world before",
+     "Consumer VR had compelling experiments but fewer full-scale marquee games."
+    ],
+    [
+     "The move",
+     "Valve developed an entire Half-Life adventure for VR, using spatial interaction rather than treating the headset as another display."
+    ],
+    [
+     "The turning point",
+     "The game demonstrated how familiar action-adventure design could be rebuilt around presence, physical interaction and spatial problem-solving."
+    ],
+    [
+     "The rival",
+     "Other VR experiences and the earlier flatscreen Half-Life games."
+    ]
+   ],
+   "lesson": "Design for what a new interface can do uniquely, rather than translating a conventional game unchanged.",
+   "src": "Reviewed sources",
+   "srcurl": "https://www.half-life.com/en/alyx",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=LTLotwKpLgk",
+     "Half-Life: Alyx Gameplay Video 1"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Half-Life: Alyx promotional or gameplay preview from Valve"
+  },
+  {
+   "ed": 10,
+   "ch": "2020–2022 · New technology and design",
+   "title": "Microsoft Flight Simulator (2020)",
+   "year": 2020,
+   "theme": "Breakthrough",
+   "hook": "Cloud data made an entire planet the game's environment.",
+   "rows": [
+    [
+     "The world before",
+     "Flight simulation relied on carefully built scenery and limited local data."
+    ],
+    [
+     "The move",
+     "Microsoft and Asobo used Bing Maps satellite imagery and Azure cloud processing to model the world at extraordinary scale."
+    ],
+    [
+     "The turning point",
+     "The PC release in 2020, followed by Xbox in 2021, demonstrated how cloud services could extend the feasible scale of a simulation."
+    ],
+    [
+     "The rival",
+     "X-Plane and earlier Microsoft Flight Simulator editions."
+    ]
+   ],
+   "lesson": "Cloud infrastructure can change the scope of a creative product, not simply its distribution.",
+   "src": "Reviewed sources",
+   "srcurl": "https://news.xbox.com/en-us/2019/09/30/microsoft-flight-simulator-preview/",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=TYqJALPVn0Y",
+     "Microsoft Flight Simulator - Pre-Order Launch Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Microsoft Flight Simulator (2020) promotional or gameplay preview from XBOX"
+  },
+  {
+   "ed": 10,
+   "ch": "2020–2022 · New technology and design",
+   "title": "The Last of Us Part II",
+   "year": 2020,
+   "theme": "Breakthrough",
+   "hook": "Accessibility became an integral part of a blockbuster game's design.",
+   "rows": [
+    [
+     "The world before",
+     "Many games offered a relatively limited set of accessibility settings."
+    ],
+    [
+     "The move",
+     "Naughty Dog incorporated more than 60 accessibility options, including features for blind and low-vision players, hearing and fine-motor needs."
+    ],
+    [
+     "The turning point",
+     "The breadth of accessibility features demonstrated how a large story-driven action game could open its experience to players previously excluded from similar titles."
+    ],
+    [
+     "The rival",
+     "Other narrative action games, including the studio's own Uncharted 4."
+    ]
+   ],
+   "lesson": "Make access a design responsibility from the beginning, not an optional feature added after release.",
+   "src": "Reviewed sources",
+   "srcurl": "https://blog.playstation.com/2020/06/09/the-last-of-us-part-ii-accessibility-features-detailed",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=vhII1qlcZ4E",
+     "The Last of Us Part II - Official Story Trailer | PS4"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine The Last of Us Part II promotional or gameplay preview from PlayStation"
+  },
+  {
+   "ed": 10,
+   "ch": "2020–2022 · New technology and design",
+   "title": "Hades",
+   "year": 2020,
+   "theme": "Edge",
+   "hook": "A repeated failure became the engine of an unfolding narrative.",
+   "rows": [
+    [
+     "The world before",
+     "Roguelikes were defined by repetition, while story-driven games often advanced through a fixed sequence."
+    ],
+    [
+     "The move",
+     "Supergiant Games combined repeatable escape attempts with persistent character relationships and narrative progression."
+    ],
+    [
+     "The turning point",
+     "The 1.0 release added the story's true ending after a period of early access involving more than 700,000 players, according to the developer."
+    ],
+    [
+     "The rival",
+     "Dead Cells and other roguelites."
+    ]
+   ],
+   "lesson": "A repeated game loop feels more meaningful when each attempt advances the player's relationship with the world.",
+   "src": "Reviewed sources",
+   "srcurl": "https://www.supergiantgames.com/blog/hades-now-out-of-early-access/",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=Bz8l935Bv0Y",
+     "Hades - v1.0 Launch Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Hades promotional or gameplay preview from Supergiant Games"
+  },
+  {
+   "ed": 10,
+   "ch": "2020–2022 · New technology and design",
+   "title": "It Takes Two",
+   "year": 2021,
+   "theme": "Breakthrough",
+   "hook": "A blockbuster adventure made two players essential, not optional.",
+   "rows": [
+    [
+     "The world before",
+     "Multiplayer was frequently a mode layered onto a game that could be played alone."
+    ],
+    [
+     "The move",
+     "Hazelight built its adventure entirely around two people working together, and used Friend's Pass to let a second player join without purchasing another copy."
+    ],
+    [
+     "The turning point",
+     "The game demonstrated that cooperation could be the central narrative, mechanical and commercial premise rather than a secondary mode."
+    ],
+    [
+     "The rival",
+     "Single-player platform adventures and optional co-op games."
+    ]
+   ],
+   "lesson": "Build games around the social experience you want people to have; remove barriers to inviting others.",
+   "src": "Reviewed sources",
+   "srcurl": "https://news.ea.com/press-releases/press-releases-details/2021/It-Takes-Two-EA-and-Hazelights-Thrilling-Co-op-Only-Action-Adventure-Game-Launches-Today/",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=GAWHzGNcTEw",
+     "It Takes Two – Official Gameplay Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine It Takes Two promotional or gameplay preview from Electronic Arts"
+  },
+  {
+   "ed": 10,
+   "ch": "2020–2022 · New technology and design",
+   "title": "Elden Ring",
+   "year": 2022,
+   "theme": "Breakthrough",
+   "hook": "The Souls formula went open-world without losing its distinctive challenge.",
+   "rows": [
+    [
+     "The world before",
+     "FromSoftware had developed a devoted audience around demanding combat and interconnected levels."
+    ],
+    [
+     "The move",
+     "Elden Ring extended the studio's approach across a large explorable world, giving players more freedom to choose routes and challenges."
+    ],
+    [
+     "The turning point",
+     "The game demonstrated that exploration and discovery could broaden the appeal of a demanding action RPG. Japan Game Awards gave it the 2022 Grand Award."
+    ],
+    [
+     "The rival",
+     "Dark Souls and other large-scale fantasy open worlds."
+    ]
+   ],
+   "lesson": "Freedom to choose the next challenge can preserve difficulty while making it more approachable.",
+   "src": "Reviewed sources",
+   "srcurl": "https://awards.cesa.or.jp/2022/en/prize/year/01.html",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=lNmVhady58w",
+     "ELDEN RING Game Introduction Trailer [2022.2]"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Elden Ring promotional or gameplay preview from FromSoftware, Inc."
+  },
+  {
+   "ed": 10,
+   "ch": "2020–2022 · New technology and design",
+   "title": "Vampire Survivors",
+   "year": 2022,
+   "theme": "Hidden gem",
+   "hook": "A small, inexpensive game sparked a wave of survival action experiments.",
+   "rows": [
+    [
+     "The world before",
+     "High-end production and complex controls often dominated action-game marketing."
+    ],
+    [
+     "The move",
+     "Poncle combined automatic attacks, movement, upgrade decisions and overwhelming waves of enemies in a low-cost game."
+    ],
+    [
+     "The turning point",
+     "Vampire Survivors won Best Game at the 2023 BAFTA Games Awards, showing the commercial and critical potential of deceptively simple mechanics."
+    ],
+    [
+     "The rival",
+     "Traditional twin-stick shooters and roguelites."
+    ]
+   ],
+   "lesson": "A compounding feedback loop can outperform expensive spectacle when the design is clear and satisfying.",
+   "src": "Reviewed sources",
+   "srcurl": "https://www.guinnessworldrecords.com/world-records/777430-first-videogame-by-a-solo-developer-to-win-the-best-game-bafta",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=6HXNxWbRgsg",
+     "Vampire Survivors - Console Launch Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Vampire Survivors promotional or gameplay preview from XBOX"
+  },
+  {
+   "ed": 10,
+   "ch": "2023–2025 · New creative and commercial models",
+   "title": "Baldur's Gate 3",
+   "year": 2023,
+   "theme": "Breakthrough",
+   "hook": "A deeply systemic role-playing game reached the mainstream.",
+   "rows": [
+    [
+     "The world before",
+     "Many blockbuster RPGs narrowed branching possibilities to keep development manageable."
+    ],
+    [
+     "The move",
+     "Larian built a game around tabletop-inspired rules, flexible party tactics and consequential choices."
+    ],
+    [
+     "The turning point",
+     "Its Game of the Year win at The Game Awards 2023 demonstrated the mainstream appeal of a complex role-playing experience rather than simplified blockbuster conventions."
+    ],
+    [
+     "The rival",
+     "Divinity: Original Sin 2 and other party-based RPGs."
+    ]
+   ],
+   "lesson": "Trust players to experiment: depth can be an attraction rather than a barrier.",
+   "src": "Reviewed sources",
+   "srcurl": "https://thegameawards.com/rewind/year-2023",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=XuCfkgaaa08",
+     "Baldur's Gate 3: Launch Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Baldur's Gate 3 promotional or gameplay preview from Larian Studios"
+  },
+  {
+   "ed": 10,
+   "ch": "2023–2025 · New creative and commercial models",
+   "title": "Alan Wake 2",
+   "year": 2023,
+   "theme": "Edge",
+   "hook": "Survival horror merged interactive fiction, live-action storytelling and experimental presentation.",
+   "rows": [
+    [
+     "The world before",
+     "Blockbuster horror often relied on familiar jump scares and action structures."
+    ],
+    [
+     "The move",
+     "Remedy blended parallel protagonists, surreal storytelling and live-action sequences into a survival horror game."
+    ],
+    [
+     "The turning point",
+     "The Game Awards 2023 recognised its direction, narrative and art direction, validating unusually ambitious creative choices in a major release."
+    ],
+    [
+     "The rival",
+     "Resident Evil and conventional survival horror."
+    ]
+   ],
+   "lesson": "A coherent creative identity can make a niche genre culturally distinctive without following every category convention.",
+   "src": "Reviewed sources",
+   "srcurl": "https://www.remedygames.com/games/alan-wake-2",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=MEWgOlTIW4Y",
+     "Alan Wake 2 — Launch Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Alan Wake 2 promotional or gameplay preview from Remedy Entertainment"
+  },
+  {
+   "ed": 10,
+   "ch": "2023–2025 · New creative and commercial models",
+   "title": "Lethal Company",
+   "year": 2023,
+   "theme": "Hidden gem",
+   "hook": "A small early-access horror game turned group improvisation into the entertainment.",
+   "rows": [
+    [
+     "The world before",
+     "High-budget horror typically relied on authored sequences and detailed cinematic presentation."
+    ],
+    [
+     "The move",
+     "Zeekerss combined dangerous scrap-collection tasks, voice communication and cooperative survival."
+    ],
+    [
+     "The turning point",
+     "The game made unpredictable group encounters and amusing failures part of its appeal, demonstrating a different path to memorable social horror."
+    ],
+    [
+     "The rival",
+     "Phasmophobia and multiplayer survival horror."
+    ]
+   ],
+   "lesson": "Design situations that produce memorable stories for players to tell, rather than trying to script every moment.",
+   "src": "Reviewed sources",
+   "srcurl": "https://store.steampowered.com/app/1966720/Lethal_Company/",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=Su6OsTb1w9Q",
+     "Lethal Company - Official Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Lethal Company promotional or gameplay preview from IGN"
+  },
+  {
+   "ed": 10,
+   "ch": "2023–2025 · New creative and commercial models",
+   "title": "Helldivers 2",
+   "year": 2024,
+   "theme": "Money",
+   "hook": "A premium co-operative live-service game became a major cross-platform hit.",
+   "rows": [
+    [
+     "The world before",
+     "Sony's biggest first-party games had traditionally centred on its consoles, while live-service competition was intense."
+    ],
+    [
+     "The move",
+     "Arrowhead launched a squad-based action game simultaneously on PS5 and PC, with an ongoing shared galactic campaign."
+    ],
+    [
+     "The turning point",
+     "Sony reported 12 million copies sold across PS5 and PC in the first twelve weeks, exceeding its previous opening sales benchmark."
+    ],
+    [
+     "The rival",
+     "Destiny 2 and other co-operative live-service shooters."
+    ]
+   ],
+   "lesson": "Give a live-service game a compelling shared purpose and choose platforms that let communities grow together.",
+   "src": "Reviewed sources",
+   "srcurl": "https://www.sony.com/en/SonyInfo/IR/library/er/pdf/23q4_sonyspeech.pdf#page=8",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=-Lc2sLpWD3E",
+     "Helldivers 2: \"THE FIGHT FOR FREEDOM BEGINS\" - LAUNCH Trailer | PlayStation España"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Helldivers 2 promotional or gameplay preview from PlayStation España"
+  },
+  {
+   "ed": 10,
+   "ch": "2023–2025 · New creative and commercial models",
+   "title": "Palworld",
+   "year": 2024,
+   "theme": "Rivalry",
+   "hook": "A genre mash-up drew a huge early-access audience.",
+   "rows": [
+    [
+     "The world before",
+     "Creature collection and survival crafting had normally been associated with separate game categories."
+    ],
+    [
+     "The move",
+     "Pocketpair combined creature collecting with base-building, crafting and combat in an early-access release."
+    ],
+    [
+     "The turning point",
+     "Pocketpair reported more than 25 million total players in the first month across Steam and Xbox; this is a player figure, not unit sales."
+    ],
+    [
+     "The rival",
+     "Pokémon, ARK: Survival Evolved and other survival games."
+    ]
+   ],
+   "lesson": "Combining familiar mechanics in a surprising way can create new demand; rapid adoption is not proof of durable retention.",
+   "src": "Reviewed sources",
+   "srcurl": "https://pocketpair.jp/en/news/palworld-blasts-past-25-million-total-players-just-one-month-after-early-access-launch/",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=IltMIJeK-1M",
+     "Palworld | Early Access Launch Trailer | Pocketpair"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Palworld promotional or gameplay preview from Pocketpair Palworld"
+  },
+  {
+   "ed": 10,
+   "ch": "2023–2025 · New creative and commercial models",
+   "title": "Black Myth: Wukong",
+   "year": 2024,
+   "theme": "Fame",
+   "hook": "Chinese mythology became the centre of a globally successful AAA action game.",
+   "rows": [
+    [
+     "The world before",
+     "The international premium console and PC market had long been led by studios in Japan, North America and Europe."
+    ],
+    [
+     "The move",
+     "Game Science built a high-production action RPG drawing on the Chinese classic Journey to the West."
+    ],
+    [
+     "The turning point",
+     "China's intellectual property administration reported the developer's announcement of 10 million copies sold across platforms in just three days."
+    ],
+    [
+     "The rival",
+     "Elden Ring and other premium mythological action games."
+    ]
+   ],
+   "lesson": "Distinct cultural storytelling can be an international commercial advantage rather than a localisation obstacle.",
+   "src": "Reviewed sources",
+   "srcurl": "https://english.cnipa.gov.cn/art/2024/8/28/art_3090_194413.html",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=bzyMLoSwYvk",
+     "Black Myth: Wukong - Final Trailer | Launching August 20, 2024"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Black Myth: Wukong promotional or gameplay preview from Black Myth"
+  },
+  {
+   "ed": 10,
+   "ch": "2023–2025 · New creative and commercial models",
+   "title": "Clair Obscur: Expedition 33",
+   "year": 2025,
+   "theme": "Breakthrough",
+   "hook": "A French studio made turn-based role-playing feel contemporary again.",
+   "rows": [
+    [
+     "The world before",
+     "The biggest role-playing releases often emphasised real-time action and large production teams."
+    ],
+    [
+     "The move",
+     "Sandfall Interactive paired a reactive turn-based combat system with precise timing and a distinctive fantasy setting."
+    ],
+    [
+     "The turning point",
+     "The game won Game of the Year at The Game Awards 2025, reinforcing the creative and commercial opportunity in traditional mechanics reimagined for modern audiences."
+    ],
+    [
+     "The rival",
+     "Final Fantasy and other turn-based and action RPGs."
+    ]
+   ],
+   "lesson": "Renew an established genre by strengthening its identity, not merely replacing its mechanics.",
+   "src": "Reviewed sources",
+   "srcurl": "https://www.gamespress.com/en-US/MAJOR-THANK-YOU-UPDATE-AVAILABLE-NOW-FOR-GOTY-AWARD-WINNING-CLAIR-OBSC",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=ejgW-upPMgk",
+     "Clair Obscur: Expedition 33 | Launch Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Clair Obscur: Expedition 33 promotional or gameplay preview from Sandfall Interactive"
+  },
+  {
+   "ed": 10,
+   "ch": "2023–2025 · New creative and commercial models",
+   "title": "Hollow Knight: Silksong",
+   "year": 2025,
+   "theme": "Fame",
+   "hook": "An eagerly awaited indie sequel made anticipation itself a defining story.",
+   "rows": [
+    [
+     "The world before",
+     "Hollow Knight had built a dedicated audience for independently developed metroidvanias."
+    ],
+    [
+     "The move",
+     "Team Cherry developed its sequel around Hornet and a new interconnected world, releasing it on 4 September 2025 after years of anticipation."
+    ],
+    [
+     "The turning point",
+     "The launch illustrated the degree of public interest an indie series can command without a conventional AAA development or marketing model."
+    ],
+    [
+     "The rival",
+     "Hollow Knight and other modern metroidvanias."
+    ]
+   ],
+   "lesson": "Audience trust is valuable, but anticipation must ultimately be converted into a satisfying game.",
+   "src": "Reviewed sources",
+   "srcurl": "https://store.steampowered.com/app/1030300/Hollow_Knight%3A_Silksong/",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=6XGeJwsUP9c",
+     "Hollow Knight: Silksong - Release Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Hollow Knight: Silksong promotional or gameplay preview from Team Cherry"
+  },
+  {
+   "ed": 10,
+   "ch": "2023–2025 · New creative and commercial models",
+   "title": "Split Fiction",
+   "year": 2025,
+   "theme": "Edge",
+   "hook": "Co-op design became a studio's repeatable creative signature.",
+   "rows": [
+    [
+     "The world before",
+     "It Takes Two had demonstrated demand for adventures built solely for two players."
+    ],
+    [
+     "The move",
+     "Hazelight returned with cooperative mechanics that shift between science-fiction and fantasy worlds, supporting cross-play and Friend's Pass."
+    ],
+    [
+     "The turning point",
+     "The release showed how an identifiable co-op design philosophy could support a different story and new gameplay ideas rather than a conventional sequel."
+    ],
+    [
+     "The rival",
+     "It Takes Two and other cooperative adventures."
+    ]
+   ],
+   "lesson": "A creative identity is strongest when it can generate new experiences without repeating a formula unchanged.",
+   "src": "Reviewed sources",
+   "srcurl": "https://news.ea.com/press-releases/press-releases-details/2025/Leap-Between-Sci-Fi-and-Fantasy-Worlds-in-Split-Fiction-an-All-New-Co-op-Adventure-From-Hazelight-and-EA-Originals/default.aspx",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=fcwngWPXQtg",
+     "Split Fiction | Official Gameplay Reveal Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Split Fiction promotional or gameplay preview from Electronic Arts"
+  },
+  {
+   "ed": 10,
+   "ch": "2026 · The latest chapter",
+   "title": "Resident Evil Requiem",
+   "year": 2026,
+   "theme": "Fame",
+   "hook": "A long-running horror franchise combined tension and action across two playable perspectives.",
+   "rows": [
+    [
+     "The world before",
+     "Resident Evil had repeatedly reinvented itself, shifting between survival horror and action."
+    ],
+    [
+     "The move",
+     "Capcom launched Requiem on 27 February 2026 with contrasting perspectives and play styles."
+    ],
+    [
+     "The turning point",
+     "Capcom announced five million units sold by 4 March 2026, showing the continuing commercial relevance of a strategically renewed franchise. Its longer-term design impact is still emerging."
+    ],
+    [
+     "The rival",
+     "Resident Evil's own earlier reinventions and modern survival horror."
+    ]
+   ],
+   "lesson": "Long-running franchises can serve different audiences through deliberate design contrasts rather than abandoning their identity.",
+   "src": "Reviewed sources",
+   "srcurl": "https://www.capcom.co.jp/ir/english/news/html/e260304.html",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=9lrThxCoznw",
+     "Resident Evil Requiem - Launch Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Resident Evil Requiem promotional or gameplay preview from Resident Evil"
+  },
+  {
+   "ed": 10,
+   "ch": "2026 · The latest chapter",
+   "title": "007 First Light",
+   "year": 2026,
+   "theme": "Edge",
+   "hook": "James Bond returned as an original game story rather than a film adaptation.",
+   "rows": [
+    [
+     "The world before",
+     "Many previous licensed Bond games were adaptations or closely tied to the films."
+    ],
+    [
+     "The move",
+     "IO Interactive developed its own young Bond origin story and launched the game globally on 27 May 2026."
+    ],
+    [
+     "The turning point",
+     "The release is a useful contemporary test of how a licence can support original interactive storytelling. Its long-term influence is not yet established."
+    ],
+    [
+     "The rival",
+     "GoldenEye 007 and IO Interactive's Hitman series."
+    ]
+   ],
+   "lesson": "Licensed worlds are most interesting when a studio has the freedom to design for the medium, not simply reproduce another story.",
+   "src": "Reviewed sources",
+   "srcurl": "https://ioi.dk/007firstlightgame/news/2026/007-first-light-launches-globally",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=jfRZRwu4aEc",
+     "007 First Light – Official Launch Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine 007 First Light promotional or gameplay preview from IO Interactive"
+  },
+  {
+   "ed": 10,
+   "ch": "2026 · The latest chapter",
+   "title": "Phantom Blade Zero",
+   "year": 2026,
+   "theme": "Fame",
+   "hook": "Wuxia-inspired action gained recognition on the global awards stage.",
+   "rows": [
+    [
+     "The world before",
+     "Black Myth: Wukong had already demonstrated worldwide demand for ambitious action games rooted in Chinese culture."
+    ],
+    [
+     "The move",
+     "S-GAME built a martial-arts action game drawing on wuxia and a distinct visual identity."
+    ],
+    [
+     "The turning point",
+     "Phantom Blade Zero won Best Action Game at The Game Awards 2026. Its wider influence remains provisional."
+    ],
+    [
+     "The rival",
+     "Black Myth: Wukong and fast-paced action games such as Sekiro."
+    ]
+   ],
+   "lesson": "A specific cultural and mechanical identity can help a studio compete internationally without copying established leaders.",
+   "src": "Reviewed sources",
+   "srcurl": "https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=qgJBFa952mY",
+     "Phantom Blade Zero - Official Launch Trailer"
+    ]
+   ],
+   "pick": false,
+   "memory": "",
+   "image": "Genuine Phantom Blade Zero promotional or gameplay preview from Epic Games"
+  },
+  {
+   "ed": 10,
+   "ch": "2026 · The latest chapter",
+   "title": "Grand Theft Auto VI",
+   "year": 2026,
+   "theme": "Fame",
+   "hook": "The most recent chapter: an entertainment-scale launch and the next test of open-world gaming.",
+   "rows": [
+    [
+     "The world before",
+     "Grand Theft Auto V and GTA Online had established Rockstar's long-running open-world entertainment model."
+    ],
+    [
+     "The move",
+     "Rockstar released GTA VI on PlayStation 5 and Xbox Series X/S on 19 November 2026, returning to a contemporary Vice City and the wider Leonida setting."
+    ],
+    [
+     "The turning point",
+     "The Game Awards named GTA VI its 2026 Game of the Year. As of 29 December 2026, the release is only weeks old; its durable influence, commercial trajectory and industry effects cannot yet be judged."
+    ],
+    [
+     "The rival",
+     "Rockstar's own GTA V, Red Dead Redemption 2 and other ambitious open-world games."
+    ]
+   ],
+   "lesson": "Distinguish a major cultural launch from a proven long-term turning point. Track the evidence over time rather than confusing anticipation with impact.",
+   "src": "Reviewed sources",
+   "srcurl": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+   "links": [
+    [
+     "Official or publisher-linked video",
+     "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+     "Grand Theft Auto VI Launch Trailer"
+    ]
+   ],
+   "pick": true,
+   "memory": "",
+   "image": "Genuine Grand Theft Auto VI promotional or gameplay preview from Rockstar Games"
   }
  ]
 }

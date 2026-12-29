@@ -1878,5 +1878,295 @@
     "rights": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "provider": "Wikimedia Commons"
+  },
+  "10|Overwatch": {
+    "kind": "video-preview",
+    "videoId": "46CNHMWRKOo",
+    "poster": "https://i.ytimg.com/vi/46CNHMWRKOo/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=46CNHMWRKOo",
+    "title": "Overwatch - Open Beta May 5 – 9 Gameplay Trailer | PS4",
+    "credit": "PlayStation",
+    "alt": "Genuine Overwatch promotional or gameplay preview from PlayStation",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|No Man's Sky": {
+    "kind": "video-preview",
+    "videoId": "AdmVdkoNGSw",
+    "poster": "https://i.ytimg.com/vi/AdmVdkoNGSw/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=AdmVdkoNGSw",
+    "title": "No Man's Sky | Launch trailer | PS4",
+    "credit": "PlayStation Europe",
+    "alt": "Genuine No Man's Sky promotional or gameplay preview from PlayStation Europe",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|PUBG: Battlegrounds": {
+    "kind": "video-preview",
+    "videoId": "fDLAFIhfFy4",
+    "poster": "https://i.ytimg.com/vi/fDLAFIhfFy4/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=fDLAFIhfFy4",
+    "title": "PLAYERUNKNOWN'S BATTLEGROUNDS - Steam Early Access Launch Trailer",
+    "credit": "PUBG: BATTLEGROUNDS",
+    "alt": "Genuine PUBG: Battlegrounds promotional or gameplay preview from PUBG: BATTLEGROUNDS",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Cuphead": {
+    "kind": "video-preview",
+    "videoId": "KAriv93tzI0",
+    "poster": "https://i.ytimg.com/vi/KAriv93tzI0/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=KAriv93tzI0",
+    "title": "Cuphead Launch Trailer | Xbox One | Windows 10 | Steam | GOG",
+    "credit": "Studio MDHR",
+    "alt": "Genuine Cuphead promotional or gameplay preview from Studio MDHR",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Red Dead Redemption 2": {
+    "kind": "video-preview",
+    "videoId": "HVRzx17WHVk",
+    "poster": "https://i.ytimg.com/vi/HVRzx17WHVk/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=HVRzx17WHVk",
+    "title": "Red Dead Redemption 2 Launch Trailer",
+    "credit": "Rockstar Games",
+    "alt": "Genuine Red Dead Redemption 2 promotional or gameplay preview from Rockstar Games",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|God of War (2018)": {
+    "kind": "video-preview",
+    "videoId": "TV07cZLWIjc",
+    "poster": "https://i.ytimg.com/vi/TV07cZLWIjc/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=TV07cZLWIjc",
+    "title": "God of War – Father and Son Trailer | PS4",
+    "credit": "PlayStation",
+    "alt": "Genuine God of War (2018) promotional or gameplay preview from PlayStation",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Apex Legends": {
+    "kind": "video-preview",
+    "videoId": "UMJb_mkqynU",
+    "poster": "https://i.ytimg.com/vi/UMJb_mkqynU/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=UMJb_mkqynU",
+    "title": "Apex Legends Gameplay Trailer",
+    "credit": "Apex Legends",
+    "alt": "Genuine Apex Legends promotional or gameplay preview from Apex Legends",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Death Stranding": {
+    "kind": "video-preview",
+    "videoId": "tCI396HyhbQ",
+    "poster": "https://i.ytimg.com/vi/tCI396HyhbQ/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=tCI396HyhbQ",
+    "title": "Death Stranding - Launch Trailer | PS4",
+    "credit": "PlayStation",
+    "alt": "Genuine Death Stranding promotional or gameplay preview from PlayStation",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Cyberpunk 2077": {
+    "kind": "video-preview",
+    "videoId": "BO8lX3hDU30",
+    "poster": "https://i.ytimg.com/vi/BO8lX3hDU30/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=BO8lX3hDU30",
+    "title": "Cyberpunk 2077 — Official Gameplay Trailer",
+    "credit": "Cyberpunk 2077",
+    "alt": "Genuine Cyberpunk 2077 promotional or gameplay preview from Cyberpunk 2077",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Half-Life: Alyx": {
+    "kind": "video-preview",
+    "videoId": "LTLotwKpLgk",
+    "poster": "https://i.ytimg.com/vi/LTLotwKpLgk/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=LTLotwKpLgk",
+    "title": "Half-Life: Alyx Gameplay Video 1",
+    "credit": "Valve",
+    "alt": "Genuine Half-Life: Alyx promotional or gameplay preview from Valve",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Microsoft Flight Simulator (2020)": {
+    "kind": "video-preview",
+    "videoId": "TYqJALPVn0Y",
+    "poster": "https://i.ytimg.com/vi/TYqJALPVn0Y/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=TYqJALPVn0Y",
+    "title": "Microsoft Flight Simulator - Pre-Order Launch Trailer",
+    "credit": "XBOX",
+    "alt": "Genuine Microsoft Flight Simulator (2020) promotional or gameplay preview from XBOX",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|The Last of Us Part II": {
+    "kind": "video-preview",
+    "videoId": "vhII1qlcZ4E",
+    "poster": "https://i.ytimg.com/vi/vhII1qlcZ4E/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=vhII1qlcZ4E",
+    "title": "The Last of Us Part II - Official Story Trailer | PS4",
+    "credit": "PlayStation",
+    "alt": "Genuine The Last of Us Part II promotional or gameplay preview from PlayStation",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Hades": {
+    "kind": "video-preview",
+    "videoId": "Bz8l935Bv0Y",
+    "poster": "https://i.ytimg.com/vi/Bz8l935Bv0Y/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=Bz8l935Bv0Y",
+    "title": "Hades - v1.0 Launch Trailer",
+    "credit": "Supergiant Games",
+    "alt": "Genuine Hades promotional or gameplay preview from Supergiant Games",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|It Takes Two": {
+    "kind": "video-preview",
+    "videoId": "GAWHzGNcTEw",
+    "poster": "https://i.ytimg.com/vi/GAWHzGNcTEw/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=GAWHzGNcTEw",
+    "title": "It Takes Two – Official Gameplay Trailer",
+    "credit": "Electronic Arts",
+    "alt": "Genuine It Takes Two promotional or gameplay preview from Electronic Arts",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Elden Ring": {
+    "kind": "video-preview",
+    "videoId": "lNmVhady58w",
+    "poster": "https://i.ytimg.com/vi/lNmVhady58w/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=lNmVhady58w",
+    "title": "ELDEN RING Game Introduction Trailer [2022.2]",
+    "credit": "FromSoftware, Inc.",
+    "alt": "Genuine Elden Ring promotional or gameplay preview from FromSoftware, Inc.",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Vampire Survivors": {
+    "kind": "video-preview",
+    "videoId": "6HXNxWbRgsg",
+    "poster": "https://i.ytimg.com/vi/6HXNxWbRgsg/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=6HXNxWbRgsg",
+    "title": "Vampire Survivors - Console Launch Trailer",
+    "credit": "XBOX",
+    "alt": "Genuine Vampire Survivors promotional or gameplay preview from XBOX",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Baldur's Gate 3": {
+    "kind": "video-preview",
+    "videoId": "XuCfkgaaa08",
+    "poster": "https://i.ytimg.com/vi/XuCfkgaaa08/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=XuCfkgaaa08",
+    "title": "Baldur's Gate 3: Launch Trailer",
+    "credit": "Larian Studios",
+    "alt": "Genuine Baldur's Gate 3 promotional or gameplay preview from Larian Studios",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Alan Wake 2": {
+    "kind": "video-preview",
+    "videoId": "MEWgOlTIW4Y",
+    "poster": "https://i.ytimg.com/vi/MEWgOlTIW4Y/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=MEWgOlTIW4Y",
+    "title": "Alan Wake 2 — Launch Trailer",
+    "credit": "Remedy Entertainment",
+    "alt": "Genuine Alan Wake 2 promotional or gameplay preview from Remedy Entertainment",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Lethal Company": {
+    "kind": "video-preview",
+    "videoId": "Su6OsTb1w9Q",
+    "poster": "https://i.ytimg.com/vi/Su6OsTb1w9Q/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=Su6OsTb1w9Q",
+    "title": "Lethal Company - Official Trailer",
+    "credit": "IGN",
+    "alt": "Genuine Lethal Company promotional or gameplay preview from IGN",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Helldivers 2": {
+    "kind": "video-preview",
+    "videoId": "-Lc2sLpWD3E",
+    "poster": "https://i.ytimg.com/vi/-Lc2sLpWD3E/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=-Lc2sLpWD3E",
+    "title": "Helldivers 2: \"THE FIGHT FOR FREEDOM BEGINS\" - LAUNCH Trailer | PlayStation España",
+    "credit": "PlayStation España",
+    "alt": "Genuine Helldivers 2 promotional or gameplay preview from PlayStation España",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Palworld": {
+    "kind": "video-preview",
+    "videoId": "IltMIJeK-1M",
+    "poster": "https://i.ytimg.com/vi/IltMIJeK-1M/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=IltMIJeK-1M",
+    "title": "Palworld | Early Access Launch Trailer | Pocketpair",
+    "credit": "Pocketpair Palworld",
+    "alt": "Genuine Palworld promotional or gameplay preview from Pocketpair Palworld",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Black Myth: Wukong": {
+    "kind": "video-preview",
+    "videoId": "bzyMLoSwYvk",
+    "poster": "https://i.ytimg.com/vi/bzyMLoSwYvk/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=bzyMLoSwYvk",
+    "title": "Black Myth: Wukong - Final Trailer | Launching August 20, 2024",
+    "credit": "Black Myth",
+    "alt": "Genuine Black Myth: Wukong promotional or gameplay preview from Black Myth",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Clair Obscur: Expedition 33": {
+    "kind": "video-preview",
+    "videoId": "ejgW-upPMgk",
+    "poster": "https://i.ytimg.com/vi/ejgW-upPMgk/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=ejgW-upPMgk",
+    "title": "Clair Obscur: Expedition 33 | Launch Trailer",
+    "credit": "Sandfall Interactive",
+    "alt": "Genuine Clair Obscur: Expedition 33 promotional or gameplay preview from Sandfall Interactive",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Hollow Knight: Silksong": {
+    "kind": "video-preview",
+    "videoId": "6XGeJwsUP9c",
+    "poster": "https://i.ytimg.com/vi/6XGeJwsUP9c/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=6XGeJwsUP9c",
+    "title": "Hollow Knight: Silksong - Release Trailer",
+    "credit": "Team Cherry",
+    "alt": "Genuine Hollow Knight: Silksong promotional or gameplay preview from Team Cherry",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Split Fiction": {
+    "kind": "video-preview",
+    "videoId": "fcwngWPXQtg",
+    "poster": "https://i.ytimg.com/vi/fcwngWPXQtg/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=fcwngWPXQtg",
+    "title": "Split Fiction | Official Gameplay Reveal Trailer",
+    "credit": "Electronic Arts",
+    "alt": "Genuine Split Fiction promotional or gameplay preview from Electronic Arts",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Resident Evil Requiem": {
+    "kind": "video-preview",
+    "videoId": "9lrThxCoznw",
+    "poster": "https://i.ytimg.com/vi/9lrThxCoznw/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=9lrThxCoznw",
+    "title": "Resident Evil Requiem - Launch Trailer",
+    "credit": "Resident Evil",
+    "alt": "Genuine Resident Evil Requiem promotional or gameplay preview from Resident Evil",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|007 First Light": {
+    "kind": "video-preview",
+    "videoId": "jfRZRwu4aEc",
+    "poster": "https://i.ytimg.com/vi/jfRZRwu4aEc/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=jfRZRwu4aEc",
+    "title": "007 First Light – Official Launch Trailer",
+    "credit": "IO Interactive",
+    "alt": "Genuine 007 First Light promotional or gameplay preview from IO Interactive",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Phantom Blade Zero": {
+    "kind": "video-preview",
+    "videoId": "qgJBFa952mY",
+    "poster": "https://i.ytimg.com/vi/qgJBFa952mY/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=qgJBFa952mY",
+    "title": "Phantom Blade Zero - Official Launch Trailer",
+    "credit": "Epic Games",
+    "alt": "Genuine Phantom Blade Zero promotional or gameplay preview from Epic Games",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
+  },
+  "10|Grand Theft Auto VI": {
+    "kind": "video-preview",
+    "videoId": "rz1B4B2yBZY",
+    "poster": "https://i.ytimg.com/vi/rz1B4B2yBZY/hqdefault.jpg",
+    "source": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+    "title": "Grand Theft Auto VI Launch Trailer",
+    "credit": "Rockstar Games",
+    "alt": "Genuine Grand Theft Auto VI promotional or gameplay preview from Rockstar Games",
+    "rights": "YouTube-hosted linked preview; independent image reuse licence not established. Rights remain with their holders."
   }
 }

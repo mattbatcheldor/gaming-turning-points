@@ -4836,5 +4836,215 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Cliffy_B_and_Boss_Key_at_GDC_2016_(25846174186)_(cropped).jpg",
     "imageFileTitle": "File:Cliffy B and Boss Key at GDC 2016 (25846174186) (cropped).jpg",
     "imageFit": "contain"
+  },
+  "10|Overwatch": {
+    "fact": "Team composition and character identity became central to the game's appeal; Activision Blizzard reported more than 9.7 million open-beta participants.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested",
+    "game": [
+      "46CNHMWRKOo",
+      "Overwatch - Open Beta May 5 – 9 Gameplay Trailer | PS4"
+    ]
+  },
+  "10|No Man's Sky": {
+    "fact": "The initial reception was troubled; the 2018 NEXT update added multiplayer and other changes. The recovery was a gradual process, not a single relaunch.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested",
+    "extra": "https://www.nomanssky.com/2018/05/no-mans-sky-next-multiplayer-and-release-date/",
+    "extra2": "https://www.pcgamer.com/no-mans-skys-sean-murray-says-devs-should-be-quiet-after-a-rough-launch/"
+  },
+  "10|PUBG: Battlegrounds": {
+    "fact": "Its standalone release helped establish the modern battle royale template subsequently explored by Fortnite and Apex Legends.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Cuphead": {
+    "fact": "Its distinctive visual language made the game recognisable at a glance and proved that a specialised craft could differentiate a small production.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Red Dead Redemption 2": {
+    "fact": "Take-Two reported more than US$725 million in worldwide retail sell-through over the first three days, an extraordinary opening for the medium.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|God of War (2018)": {
+    "fact": "The new direction broadened the franchise's narrative identity without discarding its action foundations.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Apex Legends": {
+    "fact": "EA reported over 50 million players in the first month, demonstrating how a differentiated product and immediate access could cut through an established market.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested",
+    "extra": "https://cloud.google.com/blog/topics/customers/how-google-cloud-helped-multiplay-power-a-record-breaking-apex-legends-launch",
+    "game": [
+      "UMJb_mkqynU",
+      "Apex Legends Gameplay Trailer"
+    ]
+  },
+  "10|Death Stranding": {
+    "fact": "Shared structures give tangible value to cooperation between people who may never meet; the unusual premise became a design experiment in connection.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Cyberpunk 2077": {
+    "fact": "Sony removed the game from its digital store and offered refunds, as confirmed by CD Projekt on 18 December 2020. Update 2.0 in 2023 comprehensively revised systems, and the game later won Best Ongoing Game at The Game Awards 2023. Recovery does not erase the original customer harm.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested",
+    "extra": "https://press.cdprojektred.com/en/news/1393/update-2-0-for-cyberpunk-2077-is-now-available",
+    "extra2": "https://press.cdprojektred.com/en/news/1522/cyberpunk-2077-crowned-at-the-game-awards-2023",
+    "game": [
+      "BO8lX3hDU30",
+      "Cyberpunk 2077 — Official Gameplay Trailer"
+    ]
+  },
+  "10|Half-Life: Alyx": {
+    "fact": "The game demonstrated how familiar action-adventure design could be rebuilt around presence, physical interaction and spatial problem-solving.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested",
+    "game": [
+      "LTLotwKpLgk",
+      "Half-Life: Alyx Gameplay Video 1"
+    ]
+  },
+  "10|Microsoft Flight Simulator (2020)": {
+    "fact": "The PC release in 2020, followed by Xbox in 2021, demonstrated how cloud services could extend the feasible scale of a simulation.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested",
+    "extra": "https://news.xbox.com/en-us/2021/07/27/microsoft-flight-simulator-available-today-on-xbox-series-x-s-and-xbox-game-pass/"
+  },
+  "10|The Last of Us Part II": {
+    "fact": "The breadth of accessibility features demonstrated how a large story-driven action game could open its experience to players previously excluded from similar titles.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Hades": {
+    "fact": "The 1.0 release added the story's true ending after a period of early access involving more than 700,000 players, according to the developer.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|It Takes Two": {
+    "fact": "The game demonstrated that cooperation could be the central narrative, mechanical and commercial premise rather than a secondary mode.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested",
+    "game": [
+      "GAWHzGNcTEw",
+      "It Takes Two – Official Gameplay Trailer"
+    ]
+  },
+  "10|Elden Ring": {
+    "fact": "The game demonstrated that exploration and discovery could broaden the appeal of a demanding action RPG. Japan Game Awards gave it the 2022 Grand Award.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Vampire Survivors": {
+    "fact": "Vampire Survivors won Best Game at the 2023 BAFTA Games Awards, showing the commercial and critical potential of deceptively simple mechanics.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Baldur's Gate 3": {
+    "fact": "Its Game of the Year win at The Game Awards 2023 demonstrated the mainstream appeal of a complex role-playing experience rather than simplified blockbuster conventions.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested",
+    "extra": "https://store.steampowered.com/app/1086940/Baldurs_Gate_3/"
+  },
+  "10|Alan Wake 2": {
+    "fact": "The Game Awards 2023 recognised its direction, narrative and art direction, validating unusually ambitious creative choices in a major release.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested",
+    "extra": "https://thegameawards.com/rewind/year-2023"
+  },
+  "10|Lethal Company": {
+    "fact": "The game made unpredictable group encounters and amusing failures part of its appeal, demonstrating a different path to memorable social horror.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Helldivers 2": {
+    "fact": "Sony reported 12 million copies sold across PS5 and PC in the first twelve weeks, exceeding its previous opening sales benchmark.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Palworld": {
+    "fact": "Pocketpair reported more than 25 million total players in the first month across Steam and Xbox; this is a player figure, not unit sales.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Black Myth: Wukong": {
+    "fact": "China's intellectual property administration reported the developer's announcement of 10 million copies sold across platforms in just three days.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Clair Obscur: Expedition 33": {
+    "fact": "The game won Game of the Year at The Game Awards 2025, reinforcing the creative and commercial opportunity in traditional mechanics reimagined for modern audiences.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Hollow Knight: Silksong": {
+    "fact": "The launch illustrated the degree of public interest an indie series can command without a conventional AAA development or marketing model.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Split Fiction": {
+    "fact": "The release showed how an identifiable co-op design philosophy could support a different story and new gameplay ideas rather than a conventional sequel.",
+    "doubt": false,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested",
+    "extra": "https://www.ea.com/games/split-fiction/split-fiction/news/what-is-the-friends-pass",
+    "game": [
+      "fcwngWPXQtg",
+      "Split Fiction | Official Gameplay Reveal Trailer"
+    ]
+  },
+  "10|Resident Evil Requiem": {
+    "fact": "Capcom announced five million units sold by 4 March 2026, showing the continuing commercial relevance of a strategically renewed franchise. Its longer-term design impact is still emerging.",
+    "doubt": true,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested",
+    "extra": "https://www.gamespress.com/en-US/The-Wait-Is-Over-Resident-Evil-Requiem-Launches-Today"
+  },
+  "10|007 First Light": {
+    "fact": "The release is a useful contemporary test of how a licence can support original interactive storytelling. Its long-term influence is not yet established.",
+    "doubt": true,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested"
+  },
+  "10|Phantom Blade Zero": {
+    "fact": "Phantom Blade Zero won Best Action Game at The Game Awards 2026. Its wider influence remains provisional.",
+    "doubt": true,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested",
+    "extra": "https://www.youtube.com/watch?v=bVBYD2yJukk"
+  },
+  "10|Grand Theft Auto VI": {
+    "fact": "The Game Awards named GTA VI its 2026 Game of the Year. As of 29 December 2026, the release is only weeks old; its durable influence, commercial trajectory and industry effects cannot yet be judged.",
+    "doubt": true,
+    "sourceLabel": "Primary or contemporary source",
+    "mediaReview": "Public title/channel metadata and preview inspected; full playback not tested",
+    "extra": "https://thegameawards.com/winners/game-of-the-year"
   }
 }
